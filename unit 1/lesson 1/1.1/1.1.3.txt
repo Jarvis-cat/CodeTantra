@@ -1,0 +1,44 @@
+Programming did not always look like the code we write today. It took decades of innovation to make coding accessible and easy to read. This evolution is usually described in generations, and three of them shaped programming as we know it.
+
+
+
+The First Generation: Machine Code
+In the very beginning, programmers had to write instructions entirely in zeros and ones. This was incredibly slow and highly prone to errors. A single missing zero could crash the program or make it behave incorrectly. The computer could run this code directly with no translation, but it was a nightmare for humans.
+
+
+
+The Second Generation: Assembly Language
+To make life easier, engineers invented assembly language. Instead of binary, developers used short abbreviations called mnemonics. For example, they would type ADD to add numbers or SUB to subtract them.
+
+
+
+A processor cannot execute assembly language directly. A program called an assembler translates it into machine code, which the processor then executes. It was a step forward, but the code was still tied to the specific hardware of the computer.
+
+
+The Third Generation: High-Level Languages
+Languages like C, Java, and Python use more human-readable syntax and higher-level abstractions. Their keywords are often English words, but they follow strict rules and are not regular English.
+
+Portability: With the right compiler or interpreter, the same source code can run on different machines.
+Readability: Standard words make it easier for teams to collaborate and fix bugs.
+Abstraction: Programmers don’t need to worry about deep hardware details.
+
+Beyond The Third Generation
+Fourth-generation languages, such as SQL, state what result you want instead of how to get it. Fifth-generation languages, such as Prolog, describe a problem using facts, rules, or constraints and let the system apply logic to derive answers. They suit specific problems and don’t solve everything automatically.
+
+
+
+Visual block tools and AI code generators are not new generations. They are newer ways of writing high-level source code.
+
+------------------------------------------------------------------
+Q. What is the main benefit of high level programming languages?
+
+✔ They use common English words making them easy for humans to read and write.
+
+
+They are written entirely in raw zeros and ones.
+
+
+They communicate directly with the processor without needing any translation.
+
+
+They are only used to physically repair broken computer hardware.

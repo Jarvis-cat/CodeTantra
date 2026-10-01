@@ -1,0 +1,51 @@
+Humans communicate in complex languages like English. Computers work with electrical signals, which we represent as zeros and ones. This creates a language barrier between people and machines.
+
+
+
+The Binary Foundation
+A computer’s processor only understands machine code: instructions written in binary (0s and 1s). Machine code is specific to the type of processor, so code written for an Intel or AMD processor will not run on an ARM processor.
+
+
+
+Writing a complete program in zeros and ones is extremely slow, tedious, and error-prone for a human being. Early programmers did exactly this, and it was one of the main reasons better tools were invented.
+
+
+
+Programming Languages
+To solve this problem, we invented programming languages. These languages use English-like words and symbols, such as if, while, for, { }, and ;, so that humans can write instructions in a way that makes sense to us. The code a programmer writes is called source code.
+
+
+
+Programming languages are grouped by how close they are to the machine:
+
+Low-level languages are close to the hardware. Machine code is the lowest level. Assembly language sits just above it and uses short codes like ADD and MOV instead of binary.
+High-level languages are close to human language. Java, Python, and C are examples.
+
+The Translators
+Because the processor still only understands machine code, we use special software to translate source code into machine code.
+
+Source code (human-readable) → Translator (compiler or interpreter) → Machine code (0s and 1s) → Processor
+There are two main types of translators:
+
+Compiler: Translates the entire program into machine code before it runs.
+Interpreter: Translates and runs the program step by step, one statement at a time.
+
+
+Think of a compiler as translating an entire book into a new language once and then printing copies. An interpreter is like a live translator at a conference, who is needed every time the speech is given.
+-----------------------------------------------------
+Q. What is the primary purpose of a compiler or interpreter in programming?
+
+
+To fix broken hardware components inside the computer.
+
+
+To generate English sentences from random data.
+
+
+✔ To translate human readable code into binary machine code.
+
+
+To increase the internet speed of the processor.
+
+
+

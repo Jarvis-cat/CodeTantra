@@ -1,0 +1,36 @@
+Jumping straight into writing code is a terrible idea. Before you type a single line of code, you must carefully plan your solution.
+
+
+
+The Blueprint Analogy
+Imagine trying to build a house by simply stacking bricks together without a blueprint. The house will look terrible and will eventually collapse. Programming works the exact same way. Planning provides a solid blueprint so your final software is stable and reliable.
+
+
+
+Why We Plan
+Planning saves a massive amount of time and frustration. It is much easier to erase a mistake on a piece of paper than it is to rewrite hundreds of lines of broken code. Planning also forces you to think about edge cases and missing details before they become serious bugs.
+
+
+
+The Core Planning Steps
+When you face a new programming challenge, you should always follow these three steps:
+
+Understand: Read the requirements carefully and figure out exactly what the user actually wants.
+Deconstruct: Break the large, complex problem down into tiny, simple tasks.
+Design: Map out a clear step by step path to solve each of those tiny tasks logically.
+
+
+A professional programmer spends most of their time thinking and planning. Typing the actual code is just the final, easiest step of the entire process.
+----------------------------------------------------
+Q. What is the primary purpose of planning a program before writing the code?
+
+To translate human code into machine binary data.
+
+
+To physically clean the internal memory of the computer.
+
+
+To automatically write code without any human intervention.
+
+
+✔ To create a clear blueprint that saves time and prevents major errors.

@@ -1,0 +1,48 @@
+Once you have a solid plan in your head, you need a way to write it down. You could use standard English paragraphs, but those get confusing very quickly. Instead, programmers use pseudocode.
+
+
+
+What is Pseudocode
+The word pseudo means “not real”. Pseudocode is not real code, so a computer cannot run it. It is an informal way to describe the logic of a program using plain English and simple structure.
+
+
+
+Real programming languages follow strict grammar rules called syntax. If a rule is broken, the compiler or interpreter refuses to run the program. Pseudocode has no official syntax, so you can focus on solving the logic problem without worrying about those rules.
+
+
+
+Good pseudocode is still clear and consistent: one step per line, indentation to show structure, and simple keywords such as IF, ELSE, and REPEAT.
+
+
+
+Example Comparison:
+
+Ask the user for their age
+If the age is 18 or older
+    Display "You can vote"
+Else
+    Display "You are too young"
+Anyone can read this and easily understand what the program will do, even without programming experience.
+
+
+
+Key Points:
+
+Pseudocode is language-independent. The same pseudocode can later be written in any programming language.
+It sits between the plan and the real code, which makes converting it into a program much more straightforward.
+
+
+Pseudocode is the perfect bridge between a human thought and a computer program. Once your pseudocode is perfect, converting it into actual Java or Python code is incredibly fast and easy.
+-------------------------------------------------------------
+Q. What is the best description of pseudocode?
+
+A complex programming language used only for artificial intelligence.
+
+
+✔ An informal way to write out program logic using plain English.
+
+
+A special hardware tool used to translate binary code.
+
+
+A computer virus that pretends to be a normal program.

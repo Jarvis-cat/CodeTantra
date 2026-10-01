@@ -1,0 +1,46 @@
+ computer is an incredibly powerful machine, but it cannot think for itself. It has no common sense, so it needs exact directions to perform any task.
+
+
+
+A computer program is a sequence of instructions, written in a programming language the computer can understand and execute, to perform a specific task. Without programs, a computer has nothing to do.
+Programs are everywhere: a web browser, a mobile game, a calculator app, and a music player are all computer programs. The person who writes these instructions is called a programmer, and the process is called programming.
+
+
+
+Example:
+
+Think of a computer program as a recipe for baking a cake.
+
+
+
+A recipe tells the baker which ingredients to use and which steps to follow, in the right order. Mix the ingredients in the wrong order, and the cake fails. In the same way, a computer needs step-by-step instructions to process data correctly.
+
+
+
+There is one important difference. A human baker can use judgment: they notice when the butter is burning and adjust. A computer cannot improvise or notice mistakes. It does exactly what it is told, even when the instructions are wrong.
+
+
+
+Core Components
+Most programs work in three simple steps:
+
+Input: The program receives data. This can come from a user, a file, a sensor, or another program.
+Process: The program calculates or modifies that data.
+Output: The program produces a result. It might display it on screen, save it to a file, or store it in a database.
+
+
+A modern computer can carry out billions of instructions every second. If your instructions are wrong, it will simply make billions of mistakes per second.
+
+--------------------------------------------------------
+Q. What is the most accurate definition of a computer program?
+
+The physical hardware that processes data inside a computer
+
+
+✔ A sequence of instructions written to perform a specific task.
+
+
+A collection of data stored on a hard drive
+
+
+The operating system that manages a computer’s resources
