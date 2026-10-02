@@ -1,0 +1,30 @@
+Until now, we have seen several examples of simple algorithms in which a formula is applied to the given input to arrive at the desired output.
+
+However, in real life, algorithms are not so simple. Most of the algorithms employ conditional branching into different flows (or sequence of steps) depending on the input or an intermediary value.
+
+If the condition is true, one of the two branches is explored; else, the other alternative is taken.
+
+This is usually accomplished using the if-then-else construct in algorithms. This structure is also known as the selection structure,i.e.,, the selection is based on the result of the condition which can either be true or false.
+
+Given below is a sample algorithm which uses branching for finding the largest of two given numbers:
+Step-1: Start
+Step-2: Read number1 and number2.
+Step-3: if number1 > number2 then largest ⟸ number1.
+Step-4: if number2 > number1 then largest ⟸ number2.
+Step-5: Display the largest value.
+Step-6: Stop
+Given below is a sample algorithm which uses branching to identify if the given number is even or odd:
+Step-1: Start
+Step-2: Read a number.
+Step-3: Compute remainder ⟸ number % 2.
+Step-3:	if (remainder = 0) then    // here remainder = 0 means comparing whether remainder contains value 0 or not 
+			print "number is Even".
+		else 
+			print "number is Odd".
+Step-4: Stop
+-------------------------------------------------------------
+Q. Select all the correct statements from the list given below:
+
+✔Branching means selecting a different sequence of steps depending on a condition's result being either true or false.
+
+In branching, both the alternatives provided will always be executed irrespective of the condition.

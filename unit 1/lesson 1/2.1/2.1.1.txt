@@ -1,0 +1,25 @@
+An algorithm can be defined as “a sequence of steps to be followed for getting the desired output for a given input.”
+
+The sequence of steps of an algorithm can be stated in a human readable language (English) or in pseudo-code (i.e, - a notation resembling a simplified programming language).
+
+After the analysis stage of SDLC, producing an algorithm is the first step towards solving the given problem.
+
+There may be several ways to solve a given problem, hence there may be several algorithms for a given problem.
+
+Before attempting to write an algorithm, one should identify the expected inputs and outputs for the given problem.
+
+An algorithm has the following properties:
+Finiteness: An algorithm must always terminate after a finite number of steps.
+Definiteness: Each step of an algorithm must be precisely defined, i.e., the step should perform a clearly defined task without much complication.
+Input and Output values: The steps of the algorithm are designed to work on the input values and then produce the desired output in the final step.
+Effectiveness: The efficiency of the steps and the accuracy of the output determine the effectiveness of the algorithm.
+----------------------------------------------------------------
+Q. Select all the correct statements from the list given below.
+
+ Algorithm is a mathematical formula.
+
+✔ It is very easy to write the code in any programming language after developing an algorithm for that problem.
+
+ Only one algorithm can be written for a given problem.
+
+✔ After a finite number of steps, every algorithm must reach an end state.

@@ -1,0 +1,23 @@
+Until now we have learnt about algorithms which use a simple sequence of steps and also employ branching using the if-then-else construct.
+
+There may arise a situation in an algorithm where, we might have to repeat a single step or a set of steps multiple times until a condition is satisfied to arrive at the desired result.
+
+This repetition of steps is referred to as Iteration and is accomplished using a construct called Loops.
+
+It is represented by the while, do-while and for constructs in most programming languages.
+
+Given below is a sample algorithm that demonstrates the concept of looping to print even numbers between 2 and 99.
+Step-1: Start
+Step-2: Initialize num ⟸ 2.
+Step-3: Display the value of num.
+Step-4: Increment the value of num by 2, i.e, num ⟸ num + 2.
+Step-5: if (num < 99) then 
+			go to Step-3 //this is the step which repeats the steps from Step-3
+Step-6: Stop
+While looping, we must ensure that there is a condition which terminates the loop after some finite number of iterations. Otherwise it ends up as an infinite loop (a common mistake while writing loops).
+------------------------------------------------------------
+Q. Select all the correct statements from the list given below.
+
+Loops has two executable parts either true or false.
+
+✔Branching allows us to select an execution path while loops allow us to repeat sequence of steps.

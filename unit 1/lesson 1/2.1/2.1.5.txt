@@ -1,0 +1,15 @@
+Q. Which of the following algorithms correctly describes how to find the minimum of two numbers, a and b?
+
+✔ 1. Input: Two integers, a and b.
+   2. Compare: If a is greater than b, then b is the minimum. Otherwise, a is the minimum.
+   3. Output: Return the minimum value.
+
+1. Input: Two integers, a and b.
+2. Compare: If a is less than b, then b is the minimum. Otherwise, a is the minimum.
+3. Output: Return the minimum value.
+
+1. Input: Two integers, a and b.
+2. Compare: If a is equal to b, then return a. Otherwise, return the smaller of the two numbers.
+3. Output: Return the minimum value.
+
+None of the above

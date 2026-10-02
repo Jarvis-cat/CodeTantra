@@ -1,0 +1,52 @@
+Algorithm: Find the Maximum of Two Numbers
+
+
+
+1. Input: Two integers, a and b.
+
+2. Compare:
+
+If a is greater than b, then a is the maximum.
+Otherwise, b is the maximum.
+3. Output: Return the maximum value.
+
+
+
+Explanation:
+
+Step 1: We take two integer inputs, a and b.
+
+Step 2: We use a simple comparison to check which number is larger.
+
+Step 3: We return the larger number.
+
+
+
+Example
+
+Input: a = 7, b = 5
+
+
+
+Execution:
+
+Compare 7 and 5: Since 7 is greater, we output 7.
+
+
+
+Output: 7
+
+
+-------------------------------------------------------------------
+Q. In the algorithm to find the maximum of two numbers, which of the following statements best describes the decision-making process?
+
+The algorithm checks if both numbers are equal before making a comparison.
+
+
+✔The algorithm compares the two numbers directly and returns the greater one without needing to check equality.
+
+
+The algorithm requires sorting both numbers to determine the maximum.
+
+
+The algorithm uses a loop to evaluate multiple numbers to find the maximum.
