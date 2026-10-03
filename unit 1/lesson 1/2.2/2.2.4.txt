@@ -1,0 +1,19 @@
+A flowchart is a pictorial representation of the sequence of steps which solve a given problem.
+
+Flowchart can also act as a blueprint for solving a problem.
+
+Click on to know the different symbols used in drawing a flowchart.
+
+Some of the main advantages of a flowchart are:
+It provides an easy way of communication since a non-programmer also can easily understand the steps indicated.
+It clearly depicts the sequence of steps which detail the operations performed.
+It helps us in verifying the logic of the proposed solution even before we start coding.
+It provides a clear overview of the entire program with its solution.
+--------------------------------------------------------
+Q. Select all the correct statements rom the list given below:
+
+✔Diamond shaped symbol is used in the flowcharts to indicate a decision (or branching).
+
+✔A flowchart is a pictorial representation of an algorithm.
+
+✔An algorithm and a flowchart can specify the sequence of steps required to solve a given problem.

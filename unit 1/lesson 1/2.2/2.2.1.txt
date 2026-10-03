@@ -1,0 +1,29 @@
+Diagrammatic representation of an algorithm is called flow chart.
+
+Common Flowchart Parts:
+
+1) Terminal (Start/End): The terminal, represented by an oval shape, indicates the beginning or end of a process.
+
+2) Process: The rectangle shape represents a process or action step in the flowchart.
+
+3) Decision: The diamond shape indicates a decision point, featuring branching paths based on yes/no or true/false conditions.
+
+4) Input/Output: The parallelogram shape represents data input or output operations.
+
+5) Flow Lines: Arrow-shaped lines indicate the direction of flow from one step to the next.
+------------------------------------------------------
+Q. What is the primary purpose of a flowchart?
+
+To summarize a document
+
+
+✔To represent a sequence of steps in a process
+
+
+To analyze data
+
+
+To design a website
+
+
+

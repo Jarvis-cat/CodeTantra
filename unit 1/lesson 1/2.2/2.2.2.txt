@@ -1,0 +1,36 @@
+The following flowchart describes a simple process for a user login system.
+
+
+1. The process begins at the Start terminal.
+
+2. The user enters their login credentials. This step is represented by a parallelogram.
+
+3. A decision checks if the credentials are valid:
+
+Yes: If valid, proceed to grant access.
+No: If invalid, display an error message.
+4. After validating the credentials, the user is granted access (represented by a rectangle).
+
+5. The user is prompted to input an action they want to perform (e.g., view data, edit data).
+
+6. The action is performed after entering input.
+
+7. The process concludes at the End terminal when the user decides to stop performing actions.
+
+
+--------------------------------------------------------
+Q. What does the diamond shape in a flowchart represent?
+
+
+A process or action step
+
+
+✔A decision point with branching paths
+
+
+The start or end of a process
+
+
+Input or output operations
+
+
