@@ -1,0 +1,66 @@
+Procedural Programming:
+
+Procedural Programming is a programming approach where the focus is on functions and procedures (a set of instructions) that operate on data.
+
+The program is divided into functions or procedures.
+Data is usually shared and can be modified by any function.
+Execution follows a top-down approach.
+
+
+Object-Oriented Programming:
+
+Object-Oriented Programming focuses on objects that represent real-world entities. Each object contains data (attributes) and behavior (methods/functions).
+
+The program is divided into objects and classes.
+Data is encapsulated inside objects and can only be accessed through defined methods.
+Execution is based on interactions between objects.
+
+Key Differences Between Procedural and OOP:
+
+1. Focus
+   - Procedural Programming: Focuses on functions and step-by-step logic.
+   - Object-Oriented Programming (OOP): Focuses on objects and data.
+
+2. Data Access
+   - Procedural Programming: Data is mostly global and shared freely across functions.
+   - Object-Oriented Programming (OOP): Data is kept private or protected inside objects.
+
+3. Structure
+   - Procedural Programming: Programs are organized as a sequence of functions.
+   - Object-Oriented Programming (OOP): Programs are organized into classes and objects.
+
+4. Modularity
+   - Procedural Programming: Functions serve as the main building blocks.
+   - Object-Oriented Programming (OOP): Objects serve as the main building blocks.
+
+5. Code Reusability
+   - Procedural Programming: Harder to reuse code across different parts or projects.
+   - Object-Oriented Programming (OOP): Promotes easy code reuse through inheritance.
+
+6. Encapsulation
+   - Procedural Programming: Does not provide strict encapsulation.
+   - Object-Oriented Programming (OOP): Supports data hiding and encapsulation.
+
+7. Real-world Modeling
+   - Procedural Programming: Poor at representing real-world scenarios directly.
+   - Object-Oriented Programming (OOP): Maps real-world entities easily and naturally.
+
+8. Example Languages
+   - Procedural Programming: C, Pascal, BASIC
+   - Object-Oriented Programming (OOP): C++, Java, Python (OOP style)
+
+----------------------------------------------------------
+Q. Which of the following statements correctly distinguishes Object-Oriented Programming (OOP) from Procedural Programming?
+
+
+OOP focuses on global functions, while Procedural Programming focuses on objects and classes
+
+
+In OOP, data is shared across all functions, while Procedural Programming keeps data encapsulated in objects
+
+
+✔OOP organizes code using classes and objects, whereas Procedural Programming organizes code using functions and procedures
+
+
+Both OOP and Procedural Programming follow the top-down approach for execution and data access
+

@@ -1,0 +1,30 @@
+The C++ programming language was developed in 1983 by Bjarne Stroustrup at AT&T (American Telephonic & Telegraphic) Bell Laboratories, New Jersey. It was mainly influenced by the languages Simula 67, C and ALGOL 68.
+
+Before 1983, the language was called as C with Classes, as it was simply an extension to C language. Hence, all the concepts of C were also applicable in C++.
+
+The name comes from C's ++ operator (which increments the value of a variable) and a common naming convention of using "+" to indicate an enhanced computer program.
+
+Click on the  button to know the history and evolution of C++.
+
+Programming languages can be classified into the below three categories:
+
+Low-level programming languages: Here the communication with system is in the binary format , i.e, 0's and 1's, which can be directly executed. Meaning, these languages provide instructions which can be used to perform low-level operations like memory management etc. For example: Assembly Languages.
+
+High-level programming languages: Here the communication with system is in the form of text (usually in English) which is easily readable/understandable by humans. For example: Ada, JavaScript, Python, Ruby etc.
+
+Middle-level programming languages: These are the languages which support both features of low-level and high-level. These are also written in human readable text. They typically use tools like compilers to convert the human readable instructions (high-level language constructs) into low-level executable code (usually in binary format). Eg: C, C++, Java, etc,.
+
+The language is extremely fast, allows procedural programming for CPU intensive functions and provides greater control over hardware, because of which it has been widely used in development of gaming engines.
+----------------------------------------------
+Q. Select all correct statements given below.
+
+C++ programming language was developed in the year 1993.
+
+
+✔C++ is a middle-level language.
+
+
+C++ was created by Satya Nadella.
+
+
+✔C++ is mainly used in the development of gaming engines

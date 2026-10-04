@@ -1,0 +1,21 @@
+It may be of interest for you to know that the few parts of Apple OS X and various versions of Microsoft Windows are written in C++ language and also few application for iPod are written in C++.
+
+Symbian OS is developed using C++ which is one of the most widespread OS’s for cellular phones.
+
+The instructions (called as source code) written in C++ programming language are saved to a file with .cpp extension. For eg: Calculator.cpp. This is called a source file.
+
+There is a special program called compiler, which is used to compile the source file. Once compiled, an object file with extension .obj is created.
+
+There is yet another program called linker, which combines one or more object files to create a single executable file. The executable file can have any extension. For example, in Windows they usually have .exe extension. This file is executed to get the desired output.
+
+Click on the  button to learn the steps involved in writing and executing a C++ program.
+-------------------------------------------
+Q. After learning from the Live Demo, select all correct statements given below:
+
+✔The compiler uses the C++ source file and generates a file with .obj extension.
+
+C++ source code is written and saved in a file with .h extension.
+
+✔The file with .obj extension contains machine code.
+
+✔Linking is done after the compilation process is completed.
