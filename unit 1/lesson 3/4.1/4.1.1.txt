@@ -1,0 +1,48 @@
+C++ is an object oriented programming language which follows the structure shown below:
+Documentation section
+Link section
+Definition section
+Global definition section
+Class declarations or definitions
+Member function definitions
+main() function section beginning using {
+	Object declaration part;
+	Accessing member functions
+End of the main() section using }
+The documentation section consists of a set of comment lines giving the name of the program, the author and other details.
+
+The comment lines are specified in between /* - - - -- */ which tells us that this part is not an executable part. As well as single comment lines which are specified in //.
+
+The link section provides instructions to the compiler to link functions from the system library. The preprocessor command #include is used to link header files to our program.
+
+The definition section defines all the symbolic constants using #define preprocessor command.
+
+Some variables are used in more than one function, such variables are declared outside of all the functions i.e. common variables used in all functions are declared above the main( ) function, which is called global variable declaration.
+
+A class is an organization of data and functions which operate on them. Different variables with data types are called data members and the functions are called member functions. The combination of data members and member functions constitute a data object or simply an object.
+
+A class is normally declared outside of the main() function because all the user defined functions can access them.
+
+The member functions can be defined within the class itself or they may be defined outside the class with class name and scope resolution operator.
+
+Every C++ program must have one main() function section, because it is the starting point of execution.
+
+main() section contains two parts, declaration part and executable part. The declaration part contains the declaration of objects, which are used in the executable part.
+
+There is always at least one statement in the executable part. These two parts must appear between the opening and closing braces of main() function. All the statements in the declaration and executable parts end with a semicolon(;).
+
+Remember that all the sections except the main() function section may be optional when they are not required.
+
+Click on the  button to know the basic structure of C++ program.
+-------------------------------------------------
+Q. Select all the correct statements given below.
+
+✔Any C++ program can be developed by using the basic structure of C++ program.
+
+#include is compulsory in any C++ program.
+
+✔Compiler compiles entire program from first line to last line of the code, where as execution always starts from main() and ends with closing brace of main().
+
+✔The code which is placed in comment lines are treated as non-executable part of the program.
+
+
