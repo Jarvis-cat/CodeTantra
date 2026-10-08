@@ -1,0 +1,40 @@
+In English language we use a space to separate two words. When it comes to typing text in a computer there are different types of characters used to separate text by creating a space. These are called white space characters.
+
+The different whitespace characters in C++ are:
+Space ’ ’ – (ASCII SP) produced by pressing spacebar
+Tab ’\t’ – (ASCII HT) produced by pressing the tab key
+Form Feed character ’\f’ – (ASCII FF) usually used as the page separator char between lines/paragraphs
+Line Terminator chars (used to separate two lines) – produced by pressing Enter key:
+Line Feed - ’\n’ (ASCII LF also called NL - New Line) - used in all Unix and Mac OS X systems
+Carriage Return - ’\r’ (ASCII CR) – used in MAC OS 9 and below
+Carriage Return followed by Line Feed- ’\r\n’ (ASCII CRLF) – used in Windows systems
+The basic buildings blocks used to write a C++ program are called tokens.
+
+For example in the below sample program:
+#include <iostream>
+using  namespace std;
+int main() {
+       int num1 = 10, num2 = 20;
+       cout << "Sum of two numbers = " << num1 + num2;
+}
+Individual fragments like int, main, { etc are different types of tokens.
+
+In C++, tokens can be classified in to the below five categories:
+Identifiers – These are simple names used to refer or identify something. For example, names of classes, objects, variables, functions are called Identifiers. In the above code main, num1, num2, cout are Identifiers.
+Keywords – These are one of the 63 reserved words like class, new, if, etc. These words have special meaning when used as part of the program. We will learn more about them in later sections.
+Constants – These are the fixed values like 10, 20, "CodeTantra" etc used in a program.
+Separators or Punctuators – The following characters are called as separators - ( ) { } [] ; : ... # , . .
+Operators – The follow are called operators, - = > < == >= etc. We will learn more about them in later sections.
+-----------------------------------------------------------
+Q. Select all the correct statements for the below code:
+
+The tokens num1and num2 are called Keywords.
+
+
+✔The token int is called a keyword.
+
+
+✔The token num1 which is a variable name is called an Identifier.
+
+
+The open brace { and the close brace } used to open and close the function blocks respectively are called Operators.
