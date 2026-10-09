@@ -1,0 +1,29 @@
+In any language, we start learning words after alphabets.We use words to name and identify different things around us. In computer programming, these names are nothing but Identifiers.
+
+Identifiers are names used to refer any entity in a program. (A program can contain many entities (or building blocks) such as data types, constants, variables, functions, arrays, etc., about which we will learn in later sections.)
+
+For example, look at the program given below:
+#include <iostream>
+using  namespace std;
+int main() {
+    cout << "Hello!";
+}
+The token main is the name of a function and is called identifier.
+
+Given below are the rules for creating a valid identifier in C++:
+The first character must always be an alphabet or an underscore. The remaining characters may be a combination of one or more alphabets, digits and underscores.
+All special characters except the underscore are not allowed in an identifier.
+An identifier can be of any length.
+Click on the  button to test and verify the rules for creating valid identifiers in C++.
+
+Select all the correct statements from below.
+
+✔InDia is a valid identifier.
+
+Codetantra-software is a valid identifier.
+
+An identifier is a sequence of alphabets only.
+
+_File123 is not a valid identifier.
+
+_File124_ is not a valid identifier.

@@ -1,0 +1,12 @@
+Which of the following are valid identifiers?
+
+int second_number = 99
+
+
+int _i_am_also_a_valid_identifier = 999;
+
+
+int firstNumber = 9;
+
+
+✔All of the mentioned

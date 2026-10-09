@@ -1,0 +1,24 @@
+Any language like English, Hindi, Telugu, Tamil or German requires alphabets to form words. Likewise, a programming language also needs a set of characters to write a program.
+
+The set of characters used in a programming language is known as its Character Set.
+
+Every language makes use of its character set to form words or symbols that make up the vocabulary of the language.
+
+C++ is case sensitive. By case sensitive, we mean that the C++ compiler treats lowercase and uppercase characters differently. For example, the variable name num1 is different from Num1.
+
+C++ has its own character set as given below:
+Uppercase alphabets: A to Z
+Lowercase alphabets: a to z
+Decimal digits: 0 to 9
+Special characters: + - * / % = < >  : ; , .’ “ ?! # \ ( ) { } _ [ ] & | ^ ~
+
+Escape sequences: \b \t \v \r \f \n \\ \' \"\? \0 \a
+Select all the correct statements from below:
+
+C++ compiler treats lowercase and uppercase alphabets as same.
+
+✔Character set contains alphabets, digits, special symbols and escape sequences.
+
+✔Any character which begins with \ is called an escape sequence.
+
+We can use characters of Chinese or Hindi character set to write a C++ program.

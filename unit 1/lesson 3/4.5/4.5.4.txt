@@ -1,0 +1,41 @@
+A variable is a name give to a memory location to store some value. Since that memory location can store different values during execution of a program, the name used to refer it is called a variable.
+
+Since variables are part of identifiers, they follow the same naming rules. Like identifiers, a valid variable name may start with a alphabet or an underscore ( _ ) and later have a combination of one or more alphabets, digits and underscores.
+
+A few examples for valid variable names are : sum,total,average_marks, etc.
+
+When creating a variable we should mentioned what type of data (for example, integer or character) it would store. This is called the data type of that variable.
+
+In a C++ program, variables should be declared before they are used.
+
+The format for declaring a variable is data_type variable_name;. For example:
+int count; // int is the data type and count is the variable name
+The above declaration can also be combined with initialisation. In which case the format is data_type variable_name = constant_value;. We will learn more about data types and constants in the later sections.
+
+Below is an example of declaring and initialising a variable in the same line:
+int count = 9; // Here the variable count is being initialised to a constant value 9
+ Invalid
+#include <iostream>
+
+using  namespace std;
+int main() {
+	cout << "age : " << age; 
+	int age = 34; // this is the declaration statement
+}
+ Valid
+#include <iostream>
+
+using  namespace std;
+int main() {
+	int age = 34;
+	cout << "age : " << age; 
+}
+Select the correct statements given below.
+
+✔Variable is an identifier and used to store data.
+
+The value stored in a variable is fixed. It cannot be changed once it is initialised to a value.
+
+✔Variable is a name given to a memory location.
+
+✔The type of data stored in a variable, is specified by its data types.
