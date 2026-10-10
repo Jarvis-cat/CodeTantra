@@ -1,0 +1,42 @@
+Computer programming is all about processing information.
+This information could be of different data formats (like Image, Audio, Video, Text etc).
+When it comes to computer programming, the data contained in different formats is represented in binary form (0's and 1's), i.e. groups of Bits called as Bytes.
+For easier and efficient processing, data is classified into different types (data types) such as char, int, float, double, array, enum etc. These data types can be grouped as primitive and derived. (We will learn more about these in detail later.)
+
+The memory occupied by a variable depends on its data type.
+
+As their names suggest, primitives form the primary building blocks (these usually have built-in support in the language) and derived are usually made up of one or more primitive types.
+
+Click on the  button to know different data types available in C++.
+
+Each data type determines:
+the meaning of the data that it represents
+the possible values it can take
+the way or format in which the value of this type is stored
+the possible operations that can be performed with it
+In C++, we need to declare the type of a variable before being able to use it.
+
+For example, if we want to store a value 75 in a variable with name marks,
+we cannot directly say
+marks = 75;
+We have to first declare marks to be of type int, as given below:
+int marks; and then we can say marks = 75;
+int marks;
+marks = 75;
+We can also declare and initialise in a single step, like below:
+int marks = 75; 
+
+We will learn more about various data types in the ensuing exercises.
+----------------------------------------------------
+Q. Select all the correct statements given below.
+
+The contents of PDF and text files are not stored as bits in a hard disk.
+
+
+✔Type of data (data type) determines how much memory will be allocated to the variable.
+
+
+✔In C++, the type of a variable must be declared before it is used, and the declared type determines how its value is represented and stored.
+
+
+✔Primitive data types usually have built-in support in the language, while derived data types are made up of one or more primitive types
