@@ -1,0 +1,51 @@
+There are certain keywords in C++ that can be used with numeric data types to modify certain properties of the type, such as its range of representable values and, depending on the type and implementation, its size.
+
+
+For example, short, int, and long are different integer types with different minimum ranges. On many modern systems, an int occupies 4 bytes, while a long long occupies 8 bytes. However, the size of these types is implementation-dependent and should not be determined solely from the processor or operating system architecture.
+
+
+The short and long keywords can therefore be used to select integer types with different size and range characteristics. As the range of a type changes, the maximum and minimum values that can be represented may also change.
+
+
+The following four keywords can be used to modify certain properties of numeric data types:
+
+unsigned: This keyword specifies that the integer type can represent only non-negative values, including 0.
+signed: This keyword specifies that the integer type can represent both negative and non-negative values. For integer types such as int, if neither signed nor unsigned is specified, the type is signed by default.
+short: This keyword specifies a short integer type. It generally requires less storage than long types, but its exact size is implementation-dependent.
+long: This keyword specifies a long integer type. It generally provides a larger range than short types, but its exact size is implementation-dependent.
+
+
+C++ guarantees the following ordering for the minimum ranges of the integer types:
+
+short int <= int <= long int
+This means that int cannot have a smaller range than short int, and long int cannot have a smaller range than int. It does not necessarily mean that each type occupies a different number of bytes.
+
+
+
+For floating-point types, C++ guarantees:
+
+float <= double <= long double
+This means that double provides at least as much precision and range as float, while long double provides at least as much as double. The exact size and precision are implementation-dependent.
+
+
+
+We will learn more about the numeric data types int, float, and double in later sections.
+
+
+
+Note: The C++ standard does not formally use the term modifier for these keywords. However, because signed, unsigned, short, and long modify certain properties of data types, they are commonly referred to as type modifiers in programming books and educational material.
+
+
+------------------------------------------------------
+Q. Select all the correct statements given below.
+
+signed modifier is used as a default for every numeric data type, when signed and unsigned are not specified.
+
+
+unsigned int specifies that both positive and negative numbers can be assigned to it.
+
+
+✔The short and long modifiers are used to modify the storage space allocated to variables.
+
+
+✔long and signed long mean the same.
