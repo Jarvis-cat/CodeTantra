@@ -1,0 +1,40 @@
+In C++, the int data type is used to store integer values. The size of int is implementation-dependent, but on most modern systems, an int occupies 4 bytes (32 bits).
+
+A signed int can store both positive and negative integer values. When int is 32 bits, it can typically store values from −231 to 231 − 1, that is, −2,147,483,648 to 2,147,483,647.
+
+An unsigned int can store only non-negative integer values. When it is 32 bits, it can typically store values from 0 to 232 − 1, that is, 0 to 4,294,967,295.
+
+The size of a C++ data type is determined by the compiler, platform, and implementation. It is not directly determined by the operating system architecture. For example, an int commonly occupies 4 bytes on both 32-bit and 64-bit systems.
+
+Let us consider a sample code that uses int data type:
+#include <iostream>
+using  namespace std;
+int main() {
+	int num1 = 66;
+	int num2 = 99;
+	int total;
+	total = num1 + num2;
+	cout << "Total of the given two numbers = " << total << "\n";
+}
+In the above program, num1, num2, and total are variables of type int. The amount of memory allocated for each variable depends on the size of int on the particular system. For example, if int occupies 4 bytes on the system, each of these variables requires 4 bytes of memory.
+
+The variables num1 and num2 are initialized with the integer values 66 and 99, respectively. The variable total is initially uninitialized, but it is assigned the result of num1 + num2 before its value is used.
+
+Click on the  button to understand about int data type in C++.
+
+We cannot store decimal values (numbers with fractional part) using int data type. If we use int data type to store decimal values, decimal values will be truncated and only the whole number will be stored.
+
+We will use float or a double as the data types to store decimal numbers, which we will learn in later sections.
+--------------------------------------------------
+Q. Select all the correct statements given below.
+
+We can use an int data type to store a string.
+
+
+✔An int literal value can be a negative or a positive number with the range of -231 and 231-1.
+
+
+An int literal value can be enclosed in single or double quotes.
+
+
+✔An int data type occupies 4 bytes of memory to store an integer value.
