@@ -1,0 +1,37 @@
+In C++, short int data type occupies 2 bytes (16 bits) of memory to store an integer value.
+
+short int (or) signed short int data type denotes a 16-bit signed integer, which can hold any value between - 32,768 (-215) and 32,767 (215-1).
+
+unsigned short int data type denotes a 16-bit integer and does not use a bit to store the sign. Hence, it can hold only positive values between 0 and 65535 (216-1).
+
+Unlike int, whose size is implementation-dependent and may vary across systems (for example, 2 bytes on some older 16-bit systems), short int typically occupies 2 bytes (16 bits) of memory on both 32-bit and 64-bit systems.
+
+Let us consider a sample code that uses short int data type:
+
+#include <iostream>
+using  namespace std;
+int main() {
+	short int num1 = 3;
+	short int num2 = 5;
+	short int result;
+	result = num1 * num2;
+	cout << "Product of the given two numbers = " << result << "\n";
+}
+In the above program, 2 bytes of memory is allocated to each variable num1, num2 and they are initialized with integer constants 3 and 5 respectively.
+
+If any variable is not initialized, then by default the local variable contains garbage value (meaning some preexisting value in the allocated memory which may not make sense). Some compilers like g++ automatically initializes the uninitialized int variables to zero.
+
+Click on the Live Demo button to understand about short int data type in C++.
+---------------------------------------------------------------
+Q. Select all the correct statements given below.
+
+We can use an short data type to store a string.
+
+
+A short literal value can be enclosed in single or double quotes.
+
+
+✔short int allocates lesser memory than the int data type.
+
+
+✔A short int literal value can be a negative or a positive number with the range of -215 and 215-1.
