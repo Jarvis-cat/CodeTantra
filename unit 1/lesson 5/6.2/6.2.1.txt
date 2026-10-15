@@ -1,0 +1,37 @@
+In C++, a double data type is used to increase the accuracy of the real number, where a float is not sufficient.
+
+A double data type occupies 8 bytes (64 bits) of memory to store the real numbers, which have at least one digit after the decimal point.
+
+A double data type can hold any value between 1.7E-308 to 1.7E+308.
+
+A double data type values have a precision of 15 digits i.e., it can have 15 digits after the decimal point.
+
+Let us consider a sample code that uses the double data type.
+#include <iostream>
+using  namespace std;
+int main() {
+	double num1 = 26.7368;
+	double num2 = 1.42924;
+	double total;
+	total = num1 + num2;
+	cout << "Total of the given two numbers = ", << total;
+}
+In the above program, 8 bytes of memory is allocated to each variable num1, num2 and they are initialized with real number constants 26.7368 and 1.42924 respectively.
+
+Click on the  button to understand about double data type in C++.
+
+To extend a double data type's precision further, user can use long double data type. The long double type is guaranteed to have more bits than a double, while the exact number may vary from one hardware platform to another.
+
+A long double data type allocates 10 bytes(80 bits) of memory to store the values.
+
+A long double data type can hold any value between 3.4E-4932 to 1.1E+4932 with a precision of 19 digits.
+--------------------------------------------------
+Q. Select all the correct statements given below.
+
+✔A double data type occupies 8 bytes of memory.
+
+A double data type can have up to 10 decimal places for the fractional part.
+
+A long double data type allocates 16 bytes of memory to the variables.
+
+A double data type uses 1 bit for sign, 10 bits for exponent value and 53 bits for mantissa part.
