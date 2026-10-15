@@ -1,0 +1,29 @@
+In C++, float data type occupies 4 bytes (32 bits) of memory to store real numbers, which have at least one digit after a decimal point.
+
+A float data type can hold any value between 3.4E-38 to 3.4E+38.
+
+Floating point variables has a precision of 6 to 9 digits with most float values having at least 7 significant digits. i.e., it uses 7 digits after the decimal point.
+
+Let us consider a sample code that uses a float data type.
+#include <iostream>
+using  namespace std;
+int main() {
+	float num1 = 6.1;
+	float num2 = 9.824;
+	float total;
+	total = num1 + num2;
+	cout << "Total of the given two numbers = " << total << "\n";
+}
+In the above program, 4 bytes of memory is allocated to each variable num1, num2 and they are initialized with floating point constants 6.100000 and 9.824000.
+
+Click on the  button to understand about float data type in C++.
+---------------------------------------------------
+Q. Select all the correct statements given below.
+
+A float data type is used to allocate 4 bits of memory
+
+✔Floating point uses 7 decimal places as precision.
+
+✔A floating point number can be represented and stored in IEEE754 standard format.
+
+✔The 32 bits of a float data type uses 1 bit for sign, 8 bits for exponent value and 23 bits for mantissa part.
