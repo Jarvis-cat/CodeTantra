@@ -1,0 +1,33 @@
+In C++, the bool data type denotes a logical quantity with two possible values, indicated by the literals true or false.
+
+To declare such a value, you use the bool keyword. The variable can then be initialized with the starting value.
+
+A boolean constant is used to check the state of a variable, an expression, or a function, as true or false.
+
+A bool data type allocates 1 byte of memory to the boolean variables.
+
+The bool data type can store two value only 0 or 1, i.e., O for false & 1 for true (originally non-zero is represented as true).
+
+If the user assigned a value more than 1 to a bool variable then it stores only value 1 in that bool variable.
+
+For example consider the code:
+bool value = 124;
+cout << value; // It prints true (1)
+Let us consider another example:
+bool isHot = true;
+bool isSnowing = false;
+bool isSummer = isHot && (!isSnowing);
+The fixed values true and false used above are called boolean literals.
+-------------------------------------------------
+Q. Select all the correct statements given below.
+
+✔In C++, true is equal to 1 and false is equal to 0
+
+
+✔bool isSuccess = true; is a valid statement.
+
+
+✔bool isSuccess = false; is a valid statement.
+
+
+The default value of a bool variable is true.
