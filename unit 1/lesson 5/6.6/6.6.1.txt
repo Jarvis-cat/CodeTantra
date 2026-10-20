@@ -1,0 +1,25 @@
+Data types that are derived from fundamental data types are called derived data types.
+
+Derived data types do not create a new data types, instead they add some functionality to the existing data types.
+
+Derived data types are derived from the primitive data types by adding some additional relationship with the various elements of the primary (or scalar) data types.
+
+The derived data type may be used for representing a single value or multiple values.
+
+In C++ the derived data types are:
+
+Arrays: An array is an ordered sequence of finite data items of the same data type and that shares a common name.
+Pointers: A pointer is a special type of variable used to hold the address of another variable.
+Functions: A function is a self-contained block of one or more statements with a name.
+References: A reference is an alias (alternative name) for previously defined variable or object.
+Constants: The keyword const can be added to the declaration of an object and the value of that named constant cannot be altered during the program run.
+-----------------------------------------------------
+Q. Select all the correct statements given below.
+
+Derived data types are same as primitive data types.
+
+✔An array is a collection of same data type elements stored in a continuous memory locations.
+
+✔A reference variable is an alternative name to another variable.
+
+A pointer variable is used to store different constants.
