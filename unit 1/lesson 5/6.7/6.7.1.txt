@@ -1,0 +1,19 @@
+Data types that are derived from fundamental data types and defined by the user are called user-defined data types.
+
+In C++ the user-defined data types are:
+
+Type-definition: The keyword typedef is used to create a new name (alias) for an existing data type.
+Enumeration: The keyword enum is a user-defined data type consisting of a set of named values called elements or members.
+Structures: A structure is a collection of different data type items stored in a continuous memory location.
+Unions: A union is similar to a structure where the memory allocated for the largest data type is reused for the other types in the group.
+Classes: A class is a user defined data type, which holds its own data members and member functions, which can be accessed and used by creating instance of that class.
+------------------------------------------------
+Q. Select all the correct statements given below.
+
+User-defined data types are same as primitive data types.
+
+A structure is a collection of same data type elements stored in a continuous memory locations.
+
+✔A class is collection of data members and member functions.
+
+The keyword typedef creates a new data type.

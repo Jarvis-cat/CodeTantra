@@ -1,0 +1,50 @@
+enum is a keyword used to created an enumerated data type.
+
+enum (or enumerated data type) is a special data type consisting of a set of named values called elements or members.
+
+It is mainly used to assign names to integral constants, which make a program more readable.
+
+The format of creating a enum type is enum identifier {value1, value2,.... valueN};
+
+Enumerated types allow us to create our own symbolic names for a list of related constants.
+
+For example, we could create an enumerated type for true and false as
+enum Boolean { 
+	false, 
+	true 
+ }; 
+If we do not explicitly assign values to enum names, the compiler by default assigns values starting from 0.
+
+In the above code, false is assigned the value 0 and true is assigned 1 automatically. (The first field of enum is replaced with value 0 and next field with 1 and soon.)
+
+In the below example program shows the usage of enum.
+#include <iostream>
+using namespace std;
+int main() {
+	enum month {JAN = 1, FEB, MAR, APR, MAY, JUN, JUL, AUG, SEP, OCT, NOV, DEC};
+	enum month birthday = JUL;
+	cout << "Birthday Month = " << birthday;
+}
+The field name JAN is assigned with 1, so the next field name is automatically assigned with 2 and soon.
+
+The above program will print the output as : Birthday Month = 7.
+----------------------------------------------
+Q. What is the output of the following code?
+#include 
+using namespace std;
+int main() {
+	enum day {sunday, monday, tuesday, wednesday, thursday, friday, saturday};
+	enum day d = saturday;
+	cout << "The day number stored in d is " << d << "\n";
+}
+
+a)7
+
+
+✔b)6
+
+
+c)8
+
+
+d)5

@@ -1,0 +1,26 @@
+The syntax of using typedef is typedef existing_type new_data_type;.
+
+For example, in the below program:
+#include <iostream>
+using  namespace std;
+int main() {
+	typedef int  codetantra; //statement-1
+
+	codetantra  number = 10;
+	cout << "Given value = " << number << endl;
+}
+In statement-1, the typedef keyword is used to create codetantra as the alias for int data type. From this statement onwards codetantra is the new name for int in this program.
+
+Henceforth, the variables declared as codetantra type will also behave like an int for all practical purposes.
+
+Q. Fill the blank with appropriate result.
+
+#include 
+using namespace std;
+int main() {
+	(blank1) int Ganga;
+	Ganga marks = 100;
+	cout << "Given value = " << marks << "\n";
+}
+--------------------------------
+ANSWER. blank1 = typedef
