@@ -1,0 +1,21 @@
+The void keyword is an empty data type that represents no value. It is used in functions and pointers.
+
+While being used in functions, the void data type does not create any variable but is used to represent the return type of a function.
+
+User cannot declare a variable by using void like void bad_variable;, because it does not allocate any memory space for the void type variables.
+
+The void keyword can be used as the return type and parameter type in a function like void function1(void) { }. It specifies that the function1() function does not receive and return anything.
+
+If a pointer's type is void *, the pointer can point to any variable that is not declared with the const or volatile keyword.
+
+A void pointer cannot be dereferenced unless it is cast to another type. A void pointer can be converted into any other type of data pointer.
+-------------------------------------------------
+Q. Select all the correct statements given below.
+
+✔void means empty.
+
+void allocates 2 bytes of memory to the void variables.
+
+✔void is used as return type of the function when a function does not return anything.
+
+void is a user-defined data type
