@@ -1,0 +1,31 @@
+Boolean Literals in C++
+- The bool literal in C++ is used to represent one of the two boolean values: true (boolean true) or false (boolean false).
+- Internally, boolean true has a value of 1 and boolean false has a value of 0.
+
+Character Constants in C++
+- A character written within single quotes is called a character constant. For example: 'a', 'z', '@', '7', etc.
+- Characters are nothing but symbols which are internally given numeric codes.
+- If a system uses the ASCII character set, the character constant 'A' is represented by the integer value 65.
+
+Rules for Constructing Character Constants
+- A single character constant (or character constant) is a single alphabet, a single digit, or a single special symbol enclosed within single inverted quotation marks (' ').
+- The maximum length of a single character constant can be one character.
+- Each character constant has an integer value that is determined by the computer's particular character set.
+
+Examples of Valid and Invalid Character Constants
+- Valid: 'X', 'Z', '8', '?', '!', ' ' (Blank space), '+'
+- Invalid:
+  - '' => There should be a character inside single quotes
+  - C => Single quotes are missing
+  - "K" => Only single quotes are allowed
+  - 'Sum' => Only a single character is allowed inside single quotes
+-------------------------------------------------------
+Q. Select all the correct statements given below.
+
+✔Each character has its own ASCII numeric value.
+
+A character variable can be represented within single quotes.
+
+'9' is an integer constant.
+
+In the statement char ch = 'P'; ch is a character constant.

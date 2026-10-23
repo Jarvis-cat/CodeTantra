@@ -1,0 +1,31 @@
+A string constant or string literal is a sequence of zero or more characters enclosed within double quotes. Note that the quotes are not part of the string.
+
+A string constant may consist of any combination of digits, letters, escape sequences and spaces.
+
+Note that a character constant 'A' and the corresponding single character string constant "A" are not the same.
+
+In C++ programming language, the compiler automatically places a special character NULL ('\0') at the end of each string constant.
+
+The internal representation of a string constant has a NULL character at the end which makes it easier to find the end of a string. The NULL character internally represented as '\0' forms the delimiter of a string.
+
+The string constant "A" consists of character A followed by '\0'. It occupies two bytes, one for the ASCII code of A and another for the NULL character, which is used to terminate all strings.
+
+The below table shows a few examples of valid and invalid string constants:
+String Constants in C++
+
+Examples of Valid and Invalid String Constants
+- Valid: "C Programming Language", "X", "626", "" (empty or null string)
+- Invalid:
+  - Programming => Double quotes are missing
+  - 'Area' => Only double quotes are allowed
+  - Computer" => One double quote is missing
+-----------------------------------------------------
+Q. Select all the correct statements given below.
+
+A string constant is a combination of only characters.
+
+✔Each string ends with NULL ('\0') character.
+
+✔For storing a string "CodeTantra", 11 bytes are required.
+
+✔"code'tantra" is a valid string.

@@ -1,0 +1,56 @@
+Constants in C++
+- Constants are fixed values used in a program which remain unchanged during the execution of the program.
+- There are five basic types of constants in C++:
+  - Integer constants
+  - Floating point constants
+  - Boolean constants
+  - Character constants
+  - String constants
+
+Integer Constants
+- An integer constant is a sequence of digits representing a value without a decimal point.
+- Rules for Integer Constants:
+  - Comma and blank space cannot be included within integer constants.
+  - An integer constant can be preceded by a plus (+) or a minus (-) sign. If a sign does not appear, the integer will be assumed to be positive.
+  - Integer value should not exceed the maximum and minimum values that can be represented by the specified number of bits used by the system for int data type representation.
+  - An integer constant may end with l or L representing a long integer, u or U representing an unsigned int, and ul or UL representing an unsigned long int.
+
+Number Formats for Integer Constants
+1. Decimal constant (base 10): Formed using digits 0 to 9.
+2. Octal constant (base 8): Represented with a leading 0 (zero).
+3. Hexadecimal constant (base 16): Represented with a leading 0X or 0x character sequence.
+
+Examples of Valid and Invalid Integer Constants
+
+- Decimal Integer Constants
+  - Valid: 0, +1, -1, 625, -4236, 9848382, 94137994UL
+  - Invalid:
+    - 345,123 => Commas are not allowed
+    - 34 51 23 => Blank spaces are not allowed
+    - 34-51+23 => Special characters are not allowed
+    - 75.123 => The decimal point is not allowed
+
+- Octal Integer Constants
+  - Valid: 00, 01, 0627, -07757
+  - Invalid:
+    - 627 => The first digit must be a 0 (zero)
+    - 0628 => Only digits 0 through 7 should be used
+    - 06.27 => The decimal point is not allowed
+
+- Hexadecimal Integer Constants
+  - Valid: 0x0, 0X0, 0XAB25, 0X9A, 0X5dff, -0XABCD
+  - Invalid:
+    - 626 => Should start with 0x or 0X
+    - 0X6.26 => The decimal point is not allowed
+    - 0xabpq => Only characters A through F and digits 0 to 9 are allowed
+
+----------------------------------------------------- 
+Q. Select all the correct statements given below.
+
+✔Constants are also called literals.
+
+Constants can change their values during the execution of a program.
+
+Octal constant always starts with 0X.
+
+✔Hexadecimal constant can be represented using a combination of digits 0 to 9 and characters A to F.

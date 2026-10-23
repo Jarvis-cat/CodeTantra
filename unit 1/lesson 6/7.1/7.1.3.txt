@@ -1,0 +1,38 @@
+Floating-Point Constants in C++
+- A floating-point constant (or single-precision constant) is a number with a decimal point, and it can also be written in exponential form.
+- In exponential form:
+  - An exponent is written as e or E followed by a positive or negative integer.
+  - The value preceding the exponent is known as the mantissa.
+  - Examples: 2.5e4 is equivalent to 2.5 * 10^4, and 5E-3 is equivalent to 5 * 10^-3.
+
+Rules for Floating-Point Constants
+- Both the integer and fractional parts consist of a sequence of digits.
+- The exponent of a floating-point constant written in exponential form must be an integer.
+- Either the integer part or the fractional part (not both) can be omitted.
+- Either the decimal point or the exponent (not both) can be omitted.
+- Special characters except +, -, and . are not allowed.
+- Floating-point constants may end with f or F.
+
+Examples of Valid and Invalid Floating-Point Constants
+- Valid: 1., 0.5, .25, 4E-6f, 60000., 0.000415, 527.415F, -0.008e-4
+- Invalid:
+  - 5 => Either a decimal point (.) or an exponent must be present
+  - 6000E-8.2 => The exponent must be an integer value
+  - 4E 12 => Blank spaces are not allowed
+  - 5,123.45 => Commas are not allowed
+
+Single Precision vs. Double Precision
+- A double-precision floating constant is similar to a single-precision float, except that it can store a larger range of values with greater precision.
+- Floating-point constants may end with l or L to represent a long double.
+- Memory & Precision:
+  - Single-precision (float): Stored as a 32-bit number with 6 digits of precision.
+  - Double-precision (double): Occupies 64 bits in memory and has 14 or more digits of precision.
+---------------------------------------------------
+Q. Select all the correct statements given below.
+✔99.99L is a valid long double floating point constant.
+
+✔99.54E3 is equivalent to 9.954 * 104.
+
+A floating point constant can contain all types of characters.
+
+✔Floating point constants can be represented in exponential form with E.
