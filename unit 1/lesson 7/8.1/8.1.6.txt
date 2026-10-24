@@ -1,0 +1,57 @@
+Logical operators are used to perform logical operations on the given expressions.
+
+An expression containing logical operator returns either 0 (or) 1 depending upon whether the expression evaluates to false or true.
+
+Note: In C++, false is represented as 0 (zero) and all non-zero values can be treated as true.
+
+Below are the three logical operators in C:
+Operator	Description	Meaning
+&&	logical AND	It returns true when both conditions are true, otherwise returns false
+||	logical OR	It returns true when at-least one of the condition is true
+!	logical NOT	It returns true when the given expression is false and returns false when the given expression is true
+
+According to C++ coding conventions, a single space should be provided to the left and right of the operator.
+
+Below table demonstrates the use of various relational and equality operators using variables int num1 = 7;, float num2 = 5.5;, char ch = 'w':
+Expression	Interpretation	Result Value
+(num1 >= 6) && (ch == ’w’)	true	1
+(num2 < 11) && (num1 > 100)	false	0
+(ch != ’p’) || ((num1 + num2) <= 10)	true	1
+!(num1 > (num2 + 1))	false	0
+!(num1 <= 3)	true	1
+
+Click on the  button to know the working of different logical operators available in C++.
+-------------------------------------------------------
+Q. What is the output of the following code
+#include <iostream>
+using namespace std;
+int main() {
+	int num1 = 7;
+	float num2 = 5.5;
+	char ch = 'w';
+	cout << "Result1 = " << bool((num1 >= 6) && (ch == 'w')) << endl;
+	cout << "Result2 = " << bool((num2 < 11) && (num1 > 100)) << endl;
+	cout << "Result3 = " << bool((ch != 'p') || ((num1 + num2) <= 10)) << endl;
+	cout << "Result4 = " << bool(!(num1 > (num2 +1))) << endl;
+	cout << "Result5 = " << bool(!(num1 <= 3)) << endl;
+}
+Result1 = 
+
+Result2 = 
+
+Result3 = 
+
+Result4 = 
+
+Result5 = 
+--------------------------
+blank 1
+1
+blank 2
+0
+blank 3
+1
+blank 4
+0
+blank 5
+1

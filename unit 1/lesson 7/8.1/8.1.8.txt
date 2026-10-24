@@ -1,0 +1,54 @@
+In C, there are four Unary operators as given below:
+Operator	Description
++	Unary Plus, used for indicating a positive value
+-	Unary Minus, used for indicating a negative value
+++	Increment operator - Increments the value by one
+--	Decrement operator - Decrements the value by one
+The format for using a unary operator is as follows:
+ 
+operatorOperand // for  operators + and -
+
+operatorOperand  or operandOperator // for  operators ++ and --
+According to the coding conventions in C, no spaceshould be provided between a unary operator and the operand.
+
+While using a unary minus operator, a - sign precedes a single operand. The result is a negative value of the operand. It is the same as multiplying the operand by -1.
+
+While using a unary plus operator, a + sign precedes a single operand. It is the same as multiplying the operand by the constant 1.
+
+A few examples of unary plus and unary minus are: -125, -a, -(a + b), +5, +x, +(a * b), +0xAB5.
+
+The ++ operator increments the value of the operand by 1, and the -- operator decrements the value of the operand by 1.
+
+When the operators ++ or -- appear before the operands, they are called as the prefix operators.
+When the operators ++ or -- appear after the operands, they are called as the postfix operators.
+
+When an increment (++) or a decrement (--) operator is used as a prefix (i.e., applied before an operand) for example, as ++i or --i, the value of the operand is changed first. The changed value is then substituted in the expression.
+
+Click on  to know the working of a pre-increment operator.
+
+Click on  to know the working of a pre-decrement operator.
+
+When an increment (++) or a decrement (--) operator is used as a postfix (i.e.,applied after an operand) for example, as, i++ or i--, the original value of the operand is first substituted in the expression and then the value stored in the operand is changed.
+
+Click on  to know the working of a post-increment operator.
+
+Click on  to know the working of a post-decrement operator.
+-----------------------------------------------------------
+Q. After understanding the working of the prefix and postfix operators, select all the correct statements for the code given below:
+void main() {
+	int x, y, z, k;
+	x = 10;
+	y = -x;
+	z = x++;
+	k = ++x;
+}
+
+✔Value of y will be -10
+
+Value of z will be 11
+
+Value of k will be 10
+
+Value of k will be 11
+
+✔Value of k will be 12

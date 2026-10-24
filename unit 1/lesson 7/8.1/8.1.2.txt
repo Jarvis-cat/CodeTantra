@@ -1,0 +1,61 @@
+Relational and equality operators are used to test or compare two numeric values or numeric expressions.
+
+In C++, Relational and equality operators when applied on the operands produce an integer value, which is either 0 or 1 and these are often referred to as logical values. Value 0 represents false and 1 represents true.
+
+In C++, there are four relational and two equality operators. Below are the relational and equality operators:
+Operator	Description
+>	Checks for greater-than condition
+>=	Checks for greater-than-or-equals condition
+<	Checks for less-than condition
+<=	Checks for less-than-or-equals condition.
+==	Checks if two values are equal
+!=	Checks if two values are not equal
+The format for usage of relational and equality operators is
+operand1 operator operand2
+According to C++ coding conventions, a single space should be provided to the left and right of the operator.
+
+Below table demonstrates the use of various relational and equality operators using variables int num1 = 7;, float num2 = 5.5;, char ch = 'w':
+Expression	Interpretation	Result Value
+(num1 > 5)	true	1
+((num1 + num2) <= 10)	false	0
+(ch == 119)	true	1
+(ch != ’p’)	true	1
+(ch >= 10 * (num1 + num2))	false	0
+
+Click on the  button to know the working of different relational and equality operators available in C++.
+
+Q. What is the output of the following code?
+#include 
+#include 
+using namespace std;
+int main() {
+	int num1 = 7;
+	float num2 = 5.5;
+	char ch = 'w';
+	cout << "Result1 = " << bool(num1 > 5) << "\n";
+	cout << "Result2 = " << bool((num1 + num2) <= 10) << endl;
+	cout << "Result3 = " <<  bool(ch == 119) << endl;
+	cout << "Result4 = " << bool(ch != 'p') << endl;
+	cout << "Result5 = " << bool(ch >= 10 * (num1 + num2)) << endl;
+}
+Result1 = 
+
+Result2 = 
+
+Result3 = 
+
+Result4 = 
+
+Result5 = 
+------------------------------
+blank 1
+1
+blank 2
+0
+blank 3
+1
+blank 4
+1
+blank 5
+0
+

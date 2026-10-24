@@ -1,0 +1,38 @@
+When several operators appear in one expression, evaluation takes place according to certain predefined hierarchical rules.
+
+These rules specify the order of evaluation (also called precedence) which determine the priority of operators.
+
+The operator with higher precedence is evaluated before others with lesser precedence.
+
+Click on the  to see the operator precedence and associativity table.
+
+For example, the expression a = 2 + 3 * 4 - 4 / 2 + 6, it is evaluated depending on the precedence rules of the operators.
+
+a = 2 + 3 * 4 - 4 / 2 + 6	//first 3 * 4 is evaluated, * and / have highest precedence
+
+a = 2 + 12 - 4 / 2 + 6		//next 4 / 2 is evaluated
+
+a = 2 + 12 - 2 + 6			//next +, - are done simultaneously as both has same precedence
+
+a = 18
+Associativity or grouping refers to the order in which C evaluates the operations that have the same precedence level.
+
+All operators can associate either from right to left or from left to right.
+
+Parentheses may be included in an expression to change the order of evaluation. It forces the enclosed operations to be performed first because parentheses is given highest precedence.
+
+For example, in the expression a = (2 + 3) - (4 - 5) * 6 * (6 % 2), first the expressions include in parentheses are evaluated and then the remaining operators are evaluated.
+
+Click on the  button to know how the expressions are evaluated depending upon operator precedence and associativity rules.
+
+Q. What is the output of the following code?
+#include 
+using namespace std;
+int main() {
+	int a = 2 + 3 * 4 % 8 - 5 / 4;
+	cout << "a = " << a << "\n";
+}
+a =
+------------------ 
+blank 1
+5

@@ -1,0 +1,29 @@
+C++ provides compound assignment operators, which are a combination of various operators and a single assignment operator as shown below:
++=, -=, *=, /=, %=, &=, ^=, |=, <<=, >>=
+
+The format of a compound assignment operator is:
+variable operator= expression;
+Below code demonstrates the usage of += and -=:
+int x = 3, y = 4, z = 0;
+z += x; // is same as writing z = z + x;
+z -= y; // is same as writing z = z - y;
+Click on the  button to know the working of compound assignment operators.
+
+Q. Select all the valid statements from the below code.
+int x = 9, y = 3, z = 6, result1 = 0, result2 = 0, result3 = 0;
+
+result1 *= x;
+
+result2 = x += 2 * y;
+
+y *= z;
+
+result3 -= 1;
+---------------------------
+✔result1 = 0
+
+✔int result2 = x += 2 * y; results in a compilation error
+
+y *= z; results in y's value being changed to 18
+
+✔result3 = -1
