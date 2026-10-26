@@ -1,0 +1,51 @@
+Let us consider a sample code given below which prints if the given character is an alphabet or a digit.
+#include <iostream>
+using  namespace std;
+int main() {
+	char ch;
+	cout << "Enter a character : ";
+	cin >> ch;
+	if ((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z')) {
+		cout << "Given character " << ch << " is an alphabet\n";
+	}
+	if (ch >= '0' && ch <= '9') {
+		cout << "Given character " << ch << " is a digit\n";
+	}
+}
+In the above code, when an alphabet is passed as an input, both the if-blocks are executed even though the conditions are mutually exclusive. Meaning, if the first if construct is satisfied then the given input is an alphabet and the second if construct which verifies if it is a digit need not be evaluated.
+
+In such cases we should not write independent if-blocks as shown in the code above and instead use the if-else-if construct as shown in the code below.
+
+#include <iostream>
+using  namespace std;
+int main() {
+	cout << "Enter a character : ";
+	cin >> ch;
+	if ((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z')) {
+		cout << "Given character " << ch << " is an alphabet\n";
+	} else if (ch >= '0' && ch <= '9') {
+		cout << "Given character " << ch << " is a digit\n";
+	}
+}
+
+--------------------------------------------------
+Q. Select all the correct statements given below for the code:
+if (expression_1) {
+	statement_1;
+} else if (expression_2) {
+	statement_2;
+} else if (expression_3) {
+	statement_3;
+} else if (expression_4) {
+	statement_4;
+} else {
+	statement_5;
+}
+
+if expression_1, expression_2 and expression_3 evaluate to true, their corresponding if-blocks i.e, statement_1, statement_2 and statement_3 are executed in the same order.
+
+✔if expression_1, expression_2 and expression_3 evaluate to true only the first if-block containing statement_1 will be executed and the remaining conditions will be ignored.
+
+✔If none of the expressions in the if conditions from expression_1 to expression_4 evaluates to true, the control enters into the else block and executes the statement_5.
+
+The statement_5 in the else-block is always executed irrespective of the whether the control goes into any of its prior if-blocks or not.
