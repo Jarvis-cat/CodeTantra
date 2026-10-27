@@ -1,0 +1,38 @@
+The switch-case construct is an alternative to if-else-if construct. Below code shows the general format of a switch-case construct:
+switch (expression) {
+	case constant_1 :	statement_1;
+						break;
+
+	case constant_2 :	statement_2;
+						statement_3;
+						break;
+						...
+						...
+
+			default :	statement_n;
+						break;
+}
+The expressions constants_1 to constant_n are known as constant-expressions. These can be constant values of type int or char and can also be expressions involving such constants.
+
+The code fragments "case constant_1:" are know as case labels.
+
+The expression must evaluate to an int or a char value.
+
+The expression is evaluated first and its value is then matched against the case labels. When a match is found, the statements following that case will be executed.
+
+If there is no match with any of the case labels, the statements following the default: case will be executed.
+
+The default part is optional. If the default part is omitted and the integer value of the expression does not match with any of the available case labels, then no statement with in the switch-case construct will be executed.
+
+If a break; statement is not included in case-statement, the execution control-flow will fall through into the subsequent case statement until it encounters a break statement.
+
+Click on  to understand the difference between if-else-if and switch-case constructs.
+
+---------------------------------------------
+✔The expression in switch-case must be either an int or a char.
+
+The default case can be specified only at the end of all the case labels.
+
+✔A break statement breaks the control flow and transfer the control out of the switch-case block.
+
+If a break statement is not specified in a switch-case, compiler will flag it as an error.
