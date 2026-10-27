@@ -1,0 +1,33 @@
+Q. The below code demonstrates how a fall-through happens when a break; is not used in a case.
+
+You will also notice that the default: case is not mandatory.
+
+What is the output of the following code?
+#include 
+using namespace std;
+int main() {
+	switch (3) {
+		case 1:
+			cout << "One\n";
+		case 2:
+			cout << "Two\n";
+		case 3:
+			cout << "Three\n";
+		case 10:
+			cout << "Ten\n";
+			break;
+		default :
+			cout << "This is default case\n";
+	}
+}
+
+Three
+
+✔Three
+  Ten
+
+One
+Three
+Ten
+
+This is default case
