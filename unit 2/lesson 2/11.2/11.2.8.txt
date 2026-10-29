@@ -1,0 +1,22 @@
+Select the correct output in the below C++ code?
+#include <iostream>
+using  namespace std;
+int main() {
+	int choice = -2 ;
+	switch (choice) {
+		case -1:
+			cout << "Case: -1\n";
+			break;
+		case -2:
+			cout << "Case: -2\n";
+			break;
+	}
+}
+
+Will result in a compilation error.
+
+Case: -1 Case: -2
+
+Case: -1
+
+✔Case: -2

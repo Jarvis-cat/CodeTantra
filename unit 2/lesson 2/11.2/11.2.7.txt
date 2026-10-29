@@ -1,0 +1,23 @@
+Select the correct output in the below C++ code?
+#include <iostream>
+using  namespace std;
+int main() {
+	int i = 1;
+	switch (i) {
+		cout << "This is C++ program";
+		case 1:
+			cout << "Case-1";
+			break;
+		case 2:
+			cout << "Case-2";
+			break;
+	}
+}
+
+This is C++ program
+
+This is C++ program Case-1
+
+✔Case-1
+
+Compilation error
