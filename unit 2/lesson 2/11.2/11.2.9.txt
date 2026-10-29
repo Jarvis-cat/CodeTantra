@@ -1,0 +1,25 @@
+Q. Select the correct output in the below C++ code?
+#include <iostream>
+using  namespace std;
+int main() {
+	int x = 4;
+	switch (x) {
+		default:cout << "Given value other than 1, 2 and 3";
+				break;
+		case 1: cout << "Given value is 1";
+				break;
+		case 2: cout << "Given value is 2";
+				break;
+		case 1 + 2: cout << "Given value is 3";
+	}
+	return 0;
+}
+
+
+Will result in a compilation error, because the default case is written in the beginning and not at the end of the switch-case block.
+
+Will result in a compilation error, because the last case case 1 + 2: is an illegal constant-expression.
+
+Given value is 3
+
+✔Given value other than 1, 2 and 3
