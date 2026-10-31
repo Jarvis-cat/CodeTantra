@@ -1,0 +1,18 @@
+Select the correct output for the below C++ code?
+#include <iostream>
+using  namespace std;
+int main() {
+	int i = 3;
+	while (i--) {
+		int i = 100;	
+		i--;
+		cout << i << " ";
+	}
+}
+99 98 97
+
+100 99 98
+
+2 2 2
+
+✔99 99 99

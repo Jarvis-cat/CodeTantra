@@ -1,0 +1,19 @@
+Select the correct output for the below C++ code?
+#include <iostream>
+using  namespace std;
+int main() {
+	int a = 6, b = 12;
+	while (a < b) {
+		cout << "CodeTantra ";
+		a+=2;
+		b-=2;
+	}
+}
+
+✔CodeTantra CodeTantra
+
+CodeTantra
+
+CodeTantra CodeTantra CodeTantra
+
+Will keep printing CodeTantra infinitely.
