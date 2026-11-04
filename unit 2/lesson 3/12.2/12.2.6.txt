@@ -1,0 +1,18 @@
+Select the correct output for the below C++ code?
+#include <iostream>
+using  namespace std;
+int main() {
+	int i = 0;
+	do {
+		i++;
+		cout << "Hello CodeTantra";
+	} while (i < 0);
+}
+
+Compiletime error
+
+It does not print anything
+
+Hello CodeTantra Hello CodeTantra
+
+✔Hello CodeTantra

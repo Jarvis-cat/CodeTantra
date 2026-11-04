@@ -1,0 +1,20 @@
+Select the correct output for the below C++ code?
+#include <iostream>
+using  namespace std;
+int main() {
+	int f = 1, i = 2;
+	do {
+		f *= i;
+	} while (++i < 5);
+	cout << f;
+}
+
+
+
+12
+
+6
+
+120
+
+✔24
