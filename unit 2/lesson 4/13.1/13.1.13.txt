@@ -1,0 +1,17 @@
+Select the output of the below C++ code?
+#include <iostream>
+using  namespace std;
+int main() {
+	int i, j;
+	for (i = 10; i <= 50; i += 10)
+		j = i / 2;
+	cout <<  j << " ";
+}
+
+5 10 15 20 25
+
+20
+
+Compilation error
+
+✔25
