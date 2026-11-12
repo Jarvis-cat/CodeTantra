@@ -1,0 +1,40 @@
+In C++ there is a special statement called break;, which is used to unconditionally transfer the execution control out of its immediately enclosing loop or switch-case block.
+
+In C++ the term break is a keyword. However when we place a semicolon after it i.e, break;, it becomes an independent statement.
+
+When a break; statement appears in a loop or in a switch-case control structure, it terminates the execution at that point and transfers execution control to the statement that immediately follows the loop or the switch-case statement.
+
+A break; statement is used to transfer control out of the enclosing switch, for, while and do-while statements.
+
+#include < iostream >
+using namespace std;
+int main() {
+	int i;
+	for (i = 1; i < 10; i++) {
+		if (i % 5 == 0) {
+			break;
+		}
+		cout << "i : " << i << endl;
+	}
+}
+Click on  to understand the working of a break; statement.
+
+Observe the given code to understand the usage of break statement.
+
+You will notice that once the condition i % 5 == 0 evaluates to true the break; statement is executed and it transfers the control out of the loop and further numbers are not printed.
+-----------------------------------------------------
+Q. Select the appropriate answers for the following question.
+
+What is the purpose of the break statement in the following code?
+
+
+✔The break statement is used to exit the for loop if i is divisible by 5.
+
+
+The break statement is used to exit the for loop if i is not divisible by 5.
+
+
+The break statement is used to print the value of i if it is divisible by 5.
+
+
+The break statement is used to print the value of i if it is not divisible by 5.
