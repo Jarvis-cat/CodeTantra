@@ -1,0 +1,22 @@
+How many times would "CodeTantra" get printed?
+#include <iostream>
+using  namespace std;
+int main() {
+	int x;
+	for (x = -1; x <= 10; x++) {
+		if (x < 5) {
+			continue;
+		} else {
+			break;
+		}
+		cout << "CodeTantra\n";
+	}
+}
+
+10 times
+
+11 times
+
+✔0 times
+
+Infinite times
