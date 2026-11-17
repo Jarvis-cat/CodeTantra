@@ -1,0 +1,19 @@
+What is the output of the following sample code?
+#include <iostream>
+using  namespace std;
+int main() {
+	int i = 1;
+	for ( ; ; ) {
+		cout << i++ << " ";
+		if (i > 10)
+			break;
+	}
+}
+
+It will result in a compilation error as the condition part in the for-loop statement is missing.
+
+It will result in a compilation error as the break; statement should be enclosed in a loop and not a if condition.
+
+Program executes printing the value of i infinitely.
+
+✔1 2 3 4 5 6 7 8 9 10
