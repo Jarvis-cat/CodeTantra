@@ -1,0 +1,19 @@
+What is the output of the following sample code?
+#include <iostream>
+using  namespace std;
+int main() {
+	int x = 011, i;
+	for (i = 0; i < x; i+=3) {
+		cout << "Start ";
+		continue;
+		cout << "End ";
+	}
+}
+
+Start Start Start Start
+
+Start Start End
+
+✔Start Start Start
+
+Compiletime error
