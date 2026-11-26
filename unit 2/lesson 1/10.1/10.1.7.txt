@@ -1,0 +1,23 @@
+Q. Select the correct output for the below C++ code when the input is 6?
+#include <iostream>
+using  namespace std;
+int main() {
+	int a, b = 3;
+	cin >> a;
+	if (a)
+		b = a++ - 1;
+	cout << "a = " << a << endl;
+ 	cout << "b = " << b << endl;
+}
+
+✔a = 7
+ b = 5
+
+a = 7
+b = 6
+
+a = 6
+b = 6
+
+a = 6
+b = 5
