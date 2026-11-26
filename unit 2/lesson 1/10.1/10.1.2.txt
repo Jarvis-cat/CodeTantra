@@ -1,0 +1,44 @@
+Any valid combination of constants, variables and operators constitutes an expression. Below are a few examples of valid expressions:
+a / b
+--x
+i + (j * k) 
+When an expression is followed by a semicolon (;) it becomes a simple statement. Below are few examples of simple statements:
+a = b + c;
+x++;
+A collection of statements surrounded by an opening brace { and a closing brace } form a compound statement or a block.
+
+Below is an example for a block of statements:
+{
+	int a, b = 10;
+	a = b * b * b;
+	cout << a << " " << b;
+}
+The variables declared inside a block are visible only inside that block and cannot be accessed outside that block. (It is also called as visibility or scope of the variable.)
+
+C++ provides a special statement to control the execution of one or more statements depending on a condition. Such statements are called as control statements or control-flow statements.
+
+The control-flow statements are of three types:
+Selection Statement - is a statement whose execution results in a choice being made as to which of two or more paths should be followed.
+if construct
+if-else construct
+if-else-if construct
+Nested if-else-if construct
+switch-case construct
+Iterative Statement - is a statement which executes a set of statements repeatedly depending on a condition.
+while loop
+do-while loop
+for loop
+Unconditional Control Statement - is a statement which transfers control-flow to some other section of the program without the need of a condition.
+break statement
+continue statement
+goto statement
+----------------------------------------------------
+Q. Select all the correct statements given below.
+
+✔Control-flow statements are those which can control the execution flow.
+
+Variable declared inside a block can also be accessed outside the block.
+
+✔Iterative statements can repeat the execution of statements depending on a condition.
+
+Selection statements can be used to execute other statements repetitively.
