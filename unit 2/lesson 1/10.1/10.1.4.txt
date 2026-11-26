@@ -1,0 +1,19 @@
+Q. Select the correct output for the below C++ code?
+#include <iostream>
+using  namespace std;
+int main() {
+	int a = 3;
+	float b = 3.0;
+	if (a == b)
+		cout << "a and b are equal";
+	if (a != b)
+		cout << "a and b are not equal"; 
+}
+
+Compilation error
+
+✔a and b are equal
+
+a and b are equal a and b are not equal
+
+a and b are not equal
