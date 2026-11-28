@@ -1,0 +1,27 @@
+Q. Select the correct output for the below C++ code?
+#include <iostream>
+using  namespace std;
+int main() {
+	int i, j;
+	i = j = 10;
+	int a = 60, b = 70;
+	if (a < 100)
+		if(b > 50)
+		++i;
+	else
+		++j;
+	cout << "i = " << i << endl;
+	cout << "j = " << j << endl;
+}
+
+i = 10
+j = 10
+
+i = 11
+j = 11
+
+✔i = 11
+ j = 10
+
+i = 10
+j = 11
