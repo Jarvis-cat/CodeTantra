@@ -1,0 +1,36 @@
+A C++ program is made up of one or more functions. Functions are classified into 2 types, they are Library functions and User-defined functions.
+
+Built–in functions are predefined functions, supplied along with the compiler and these can be used in any C++ program. They are also known as library functions and all these functions are available in C++ library.
+
+Some of the examples of library functions are get(), getline(), gets(), sqrt() and so on.
+
+The functions defined by the users are called as user-defined functions. The main() function is an example of user-defined function because the code with in the main() is written by the user.
+
+Let us consider the following code.
+#include <iostream>
+#include <math.h>
+using  namespace std;
+int main() {
+	int x, y;
+	cout << "Enter a value : ";
+	cin >> x;
+	y = sqrt(x);
+	cout << "The square root of given number is : " <<  y << endl;
+}
+Here main() is user-defined function and sqrt() is a library function.
+
+The main() function invokes other functions with in it i.e., sqrt() is invoked by the main() function.
+
+Here main() is calling function and remaining are known as called functions.
+
+A function that invokes another function is known as calling function. A function which is invoked by another function is known as called function. A called function may be a calling function for another function.
+-------------------------------------------------------
+Q. Select all the correct statements given below.
+
+The main() function is a predefined function.
+
+✔The sqrt() function is a predefined function and it is available at math.h header file.
+
+✔A user-defined function can call any other functions.
+
+The function sqrt() is also available at stdio.h.

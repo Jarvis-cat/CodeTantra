@@ -1,0 +1,27 @@
+A program can be used to solve a simple problem or a large complex problem.
+
+Programs solving simple problems are easy to understand and identify mistakes, if any, in them.
+
+The steps involved in the programs for solving large complex problems are difficult to understand. So, large programs are subdivided into a number of smaller programs called subprograms or modules.
+
+Each subprogram specifies one or more actions to be performed for the larger program, such subprograms are called as subroutines or functions.
+
+Some times we need to write a particular block of code more than once in our program.
+
+C++ provides an approach in which you need to declare and define a group of statements once which can be called and used whenever required. This saves both time and space.
+
+A function is a self-contained block of statements that specifies one or more actions to be performed for a large program.
+
+Reasons for using functions are:
+It improves the readability of code.
+It enables re-usability of the code, the same function can be used in any program rather than writing the same code.
+Debugging of the code would be easier if you used functions (errors are easy to trace).
+It reduces the size of the code, where duplicate set of statements are replaced by function calls.
+---------------------------------------------------
+Q. Select all the correct statements given below.
+
+✔A function is defined once but called many number of times.
+
+✔Function is a block of statements to do one or more tasks.
+
+By writing different functions in a program, increases the length of the code

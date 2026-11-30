@@ -1,0 +1,48 @@
+Access specifiers in a class define the access control rules. The access specifiers are used to set boundaries for availability of members of a class be it data members or member functions.
+
+C++ has three access specifiers, namely:
+public
+private
+protected
+Access specifiers in the program are followed by a colon. A user can use all three specifiers in the same class to set different boundaries for different class members.
+
+By default (if no access specifier is specified), all the members of a class are private. Each member is secured and it prevents the accessing of members outside the class.
+
+The private members can be accessed only from within the class and the public members can be accessed from outside the class also.
+
+When all the members are private, there is no way to access private data members of the class. So, at least one member function must be specified as public.
+
+When the members are public, anyone can access the public members from inside and outside the class.
+
+The protected access specifier is similar to private, it makes class member inaccessible from outside the class, but they can be accessed by any subclass of that class. (Used in Inheritance, we will learn this later)
+
+The following table describes the access specifiers and their scope:
+Access Specifier	Access Permissions
+Class members	Class objects
+public	allowed	allowed
+private	allowed	not allowed
+protected	allowed	not allowed
+Let us consider the below example:
+class Salesman {
+		int person_id, product_id;
+		float target;
+	public :
+		void readData();
+		void printData();
+		float monthlySales();
+};
+In the above example, no access specifier is mentioned to the data members i.e., by default, these are private and these members can not be accessed outside the class.
+
+The member functions are specified as public, they can be accessed from outside the class. So, the public member functions are used to access the private data members.
+
+Click on the  button to know how the access specifiers controls the accessing of data members and member functions of a class.
+---------------------------------------------------
+Q. Select all the correct statements given below.
+
+A private member function can be accessed outside the class.
+
+✔When the variable is specified as protected, that variable is visible to its block and to its derived class
+
+One data member can be specified with all the three access specifiers at a time.
+
+✔The default access specifier in a class is private.
