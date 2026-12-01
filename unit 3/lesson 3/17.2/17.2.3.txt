@@ -1,0 +1,21 @@
+Whenever a function is invoked within another function, it must be declared before it's use. Such a declaration is known as function declaration or function prototype.
+
+A function declaration always ends with a semicolon (;). The general format of the function is:
+return_type function_name(parameter_list);
+In the above function declaration, the parameter names in the parameter_list are optional.
+
+Hence, it is possible to have the data type of each parameter without mentioning the parameter name as shown below.
+return_type function_name(data_type, data_type ... data_type);
+A parameterless function is declared by using void inside the parenthesis as:
+return_type function_name(void);
+For user understanding, all the function declarations are specified before the main() function.
+
+Click on the  button to know how to declare a function before using that function.
+---------------------------------------------------------
+Select all the correct statements given below
+
+✔Function declaration of an user-defined function must be specified before the usage of that function.
+
+✔The parameter_list can specify how many arguments are passed to the function.
+
+In function declaration, argument names compulsorily be specified at parameter_list.

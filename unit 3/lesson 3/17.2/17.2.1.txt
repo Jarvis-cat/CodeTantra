@@ -1,0 +1,41 @@
+User-defined functions are the functions which are defined by the user at the time of writing program.
+
+Functions are made for code re-usability and for saving time and space.
+
+In C++, main() is the user-defined function and first calling function in any program.
+
+main() is a special function which tells the compiler to start the execution of a C program from the beginning of the function main().
+
+It is not possible to have more than one main() function because the compiler will not know where to start the execution in such a situation.
+
+An identifier other than keywords followed by parenthesis is recognized as a function name by the compiler.
+
+To make use of the user-defined function the programmer must be able to know the following 3 concepts.
+Define a Function (or) Function Definition
+Function Prototype (or) Function Declaration
+Calling a Function (or) Invoke a Function
+A function definition describes what a function does, how its actions are achieved and how it is used. It consists of a function header and a function body.
+
+The general format of defining a function is
+return_type function_name(parameters list) {
+	//Local variable declarations
+	//Executable statements
+	return(expression);
+}
+The first line which heads the function is known as function header. The function header should not end with a semicolon (;) in defining a function.
+
+The function body follows the function header and it is always enclosed in braces. The body of the function is combination of local variable declarations and executable statements.
+
+Here the statements describe the actions to be performed by the function. The body of function definition is also known as a block or compound statement.
+
+The elements specified within the parenthesis of the function name are known as parameters or arguments.
+-----------------------------------------------
+Q. Select all the correct statements given below.
+
+We can write more than one main() function definition with in a program.
+
+Any function definition is ended with a semicolon (;).
+
+✔Function body contains declarations and statements.
+
+✔Compiler recognise a function as an identifier followed by parenthesis.

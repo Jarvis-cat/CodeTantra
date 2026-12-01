@@ -1,0 +1,38 @@
+The general format of defining a function is
+return_type function_name(parameters list) {
+	//Local variable declarations
+	//Executable statements
+	return(expression);
+}
+The return_type specifies the data type of the value returned by the function. The return_value may be of the primitive data type or empty data type.
+
+If return_type is omitted then the default return_type of any function is int.
+
+void is specified in the place of return_type if the function returns no value.
+
+function_name is any valid identifier. It can’t begin with underscore because such names are reserved for the use of C library.
+
+The arguments in the parameter_list are known as formal parameters. Zero or more parameters may be used. Each parameter must be preceded by its data type.
+
+More than one parameter must be separated by commas. Parameters are used to pass the values into the function definition. For parameter less functions the keyword void is placed within the parenthesis of the function name.
+
+It consists of the key word return followed by an expression within the block and it returns only a single value to the calling function when the function returns a value.
+
+A value or an expression may follow return if the function returns a value; otherwise nothing follows return.
+
+The syntax of the return statement is return(expression); (Or) return expression;.
+
+The following points must be kept in mind while defining a function.
+A function cannot be defined more than once in a program.
+One function cannot be defined within another function definition.
+Function definitions may appear in any order.
+Built-in functions are predefined and they are available in C++ library that is supplied along the compiler.
+Click on the  button to know how to define a function.
+---------------------------------------------------
+Q. Select all the correct statements given below.
+
+✔return_type specifies the data type of the value returned by the function.
+
+Any keyword with parenthesis is called as a function.
+
+✔parameter_list contains zero or more arguments
