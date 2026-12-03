@@ -1,0 +1,19 @@
+Select the correct output for the below C++ code?
+#include <iostream>
+using  namespace std;
+int test(int i) {
+	return(i++);
+}
+int main() {
+	int i = test(25);
+	cout << --i;
+}
+
+
+Compiletime error
+
+25
+
+26
+
+✔24
