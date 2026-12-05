@@ -1,0 +1,60 @@
+A local variable is declared inside a function.
+
+A local variable is visible only inside their function, only statements inside function can access that local variable.
+
+Local variables are declared when the function execution started and local variables gets destroyed when control exits from function.
+
+Let us consider an example:
+#include <iostream>
+using  namespace std;
+void test();
+int main() {
+	int a = 22, b = 44;
+	test();
+	cout << "Values in main() function a = " << a << " and b = " << b << endl;
+}
+void test() {
+	int a = 50, b = 80;
+	cout << "Values in test() function a = " << a << " and b = " << b << endl;
+}
+In the above code we have 2 functions main() and test(), in these functions local variables are declared with same variable names a and b but they are different.
+
+Operating System calls the main() function at the time of execution. the local variables with in the main() are created when the main() starts execution.
+
+when a call is made to test() function, first the control is transferred from main() to test(), next the local variables with in the test() are created and they are available only with in the test() function.
+
+After completion of execution of test() function, the local variables are destroyed and the control is transferred back to the main() function.
+
+What is the output of the following code
+#include 
+using namespace std;
+void test();
+int main() {
+	int a = 9, b = 99;
+	test();
+	cout << "Values in main() function a = " << a << " and b = " << b << endl;
+}
+void test() {
+	int a = 5, b = 55;
+	cout << "Values in test() function a = " << a << " and b = " << b << endl;
+}
+
+
+
+Values in main() function a = 9 and b = 99
+Values in test() function a = 5 and b = 55
+
+
+Values in test() function a = 9 and b = 99
+Values in main() function a = 5 and b = 55
+
+
+✔Values in test() function a = 5 and b = 55
+  Values in main() function a = 9 and b = 99
+
+
+Values in test() function a = 5 and b = 99
+Values in main() function a = 9 and b = 55
+
+
+

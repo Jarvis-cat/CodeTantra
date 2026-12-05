@@ -1,0 +1,81 @@
+
+Local variables are declared and used inside a function (or) in a block of statements.
+
+Local variables are created at the time of function call and destroyed when the function execution is completed.
+
+Local variables are accessible only with in the particular function where those variables are declared.
+
+Global variables are declared outside of all the function blocks and these variables can be used in all functions.
+
+Global variables are created at the time of program beginning and reside until the end of the entire program.
+
+Global variables are accessible in the entire program.
+
+If a local and global variable have the same name then local variable has highest precedence to access with in the function.
+
+Let us consider an example:
+#include <iostream>
+using  namespace std;
+int x = 20; // Global Variable x
+int main() {
+	int x = 10; // Local Variable x
+	change( );
+	cout <<" " << x << " "; // The value 10 is printed
+}
+void change( ) {
+	cout << " ” << x << " "; // The value 20 is printed
+}
+In the above code the global and local variables have the same variable name x, but they are different.
+
+In main() function the local variable x is only accessed, so it prints the value 10.
+
+In change() function the variable x is not declared locally so it access global variable x, so it prints 20.
+
+Click on the  button to know the usage of local and global variables.
+
+What is the output for the following code
+#include 
+using namespace std;
+int x = 15;
+void change1(int x) {
+	cout << "In change1() function x = " << x << endl;
+}
+void change2() {
+	cout << "In change2() function x = " << x << endl;
+}
+int main() {
+	int x = 10;
+	cout << "In main() function x = " << x << endl;
+	change1(x);
+	change2();
+	cout << "In main() function x = " << x << endl;
+}
+
+
+
+In main() function x = 10
+In change1() function x = 15
+In change2() function x = 10
+In main() function x = 10
+
+
+✔In main() function x = 10
+ In change1() function x = 10
+ In change2() function x = 15
+ In main() function x = 10
+
+
+In main() function x = 10
+In change1() function x = 10
+In change2() function x = 10
+In main() function x = 15
+
+
+In main() function x = 15
+In change1() function x = 10
+In change2() function x = 10
+In main() function x = 10
+
+
+
+
