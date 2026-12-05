@@ -1,0 +1,66 @@
+
+Global variables are declared outside a function.
+
+A global variable is visible to every function and can be used by any piece of code.
+
+Unlike local variables, global variables retain their values between function calls and throughout the program execution.
+
+Let us consider an example:
+#include <iostream>
+using  namespace std;
+int a = 20; // Global declaration
+void test();
+int main() {
+	cout << "In main() function a = " << a << endl; // Prints 20
+	test();
+	a = a + 15; // Uses global variable
+	cout << "In main() function a = " << a << endl; // Prints 55
+}
+void test() {
+	a = a + 20; // Uses global variable
+	cout << "In test() function a = " << a << endl; // Prints 40
+}
+In the above code, the global variable a is declared outside all the functions. So, the variable a can be accessed in every function.
+
+Operating System calls the main() function at the time of execution. The variable a has no local declaration, so it is accessed as global variable a.
+
+In test() function, there is no local declaration of variable a, the variable a gets access from the global.
+
+The global variables are destroyed only after the completion of execution of the entire program.
+
+See & retype the code below which will demonstrate the usage of global variables. What is the output for the following code
+#include 
+using namespace std;
+int a = 20;
+void test();
+int main() {
+	cout << "In main() function a = " << a << endl;
+	test();
+	a = a + 15;
+	cout << "In main() function a = " << a << endl;
+}
+void test() {
+	a = a + 20;
+	cout << "In test() function a = " << a << endl;
+}
+
+
+✔In main() function a = 20
+ In test() function a = 40
+ In main() function a = 55
+
+
+In main() function a = 40
+In test() function a = 20
+In main() function a = 55
+
+
+In main() function a = 20
+In test() function a = 55
+In main() function a = 40
+
+
+In main() function a = 50
+In test() function a = 40
+In main() function a = 20
+
