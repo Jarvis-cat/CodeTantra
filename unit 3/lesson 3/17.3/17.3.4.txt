@@ -1,0 +1,23 @@
+Select the correct output for the below C++ code?
+#include <iostream>
+using  namespace std;
+int result(int x) {
+	if (x % 2)
+		return 0;
+	else
+		return 1;
+}
+int main() {
+	int x = 3;
+	x = result(x);
+	x = result(x);
+	cout << x;
+}
+
+✔1
+
+0
+
+Compilation error
+
+No result
