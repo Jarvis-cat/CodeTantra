@@ -1,0 +1,45 @@
+In C++, the term procedure generally refers to a function that performs a specific action but does not return any value back to the caller.
+
+Unlike some older programming languages, C++ does not have a separate procedure keyword. Instead, it uses standard functions with a specific return type.
+
+THe void Keyword
+To create a procedure in C++, you define a function and set its return type to void. This tells the compiler that the function will execute its code and finish without handing back a calculated result.
+
+Example:
+
+#include <iostream>
+using namespace std;
+
+// This function acts as a procedure
+void printGreeting(string name) {
+    cout << "Hello, " << name << "!" << endl;
+}
+
+int main() {
+    string userName = "Alice";
+    printGreeting(userName); 
+    return 0;
+}
+Code Explanation:
+
+void: The return type indicating that this function yields no value, making it a procedure.
+printGreeting: The identifier used to call the procedure.
+: The parameter that accepts data into the procedure.
+: The variable passed into the procedure when it is called from the main block.
+
+
+Procedures are excellent for tasks like printing to the screen, modifying external variables, or saving data to a file where an explicit mathematical answer is not required.
+
+Which keyword is used in C++ to define a function that acts as a procedure by not returning any value?
+
+
+procedure
+
+
+null
+
+
+✔ void
+
+
+empty

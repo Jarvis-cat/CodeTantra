@@ -1,0 +1,63 @@
+Functions Versus Procedures
+In C++, both functions and procedures group code into reusable blocks. The only difference is whether they give a result back to you when they finish running.
+
+
+
+Concept
+
+Return Type
+
+How You Use It
+
+Function
+
+Specific data type (int, string)
+
+Store the result in a variable or use it in math.
+
+Procedure
+
+void
+
+Call it as a standalone command to perform an action.
+
+
+
+Example:
+
+#include <iostream>
+using namespace std;
+
+// 1. Function
+int getSum(int a, int b) {
+    return a + b; 
+}
+
+// 2. Procedure
+void showMessage() {
+    cout << "Action complete." << endl;
+}
+
+int main() {
+    int total = getSum(5, 5); // We can store this result
+    showMessage();            // We just command this to run
+    return 0;
+}
+Code Explanation:
+
+The 
+ block is a function because it computes a number and hands it back.
+The showMessage block is a procedure because it uses the void keyword to just perform an action and stop.
+-----------------------------------------------------
+Q. Which of the following best describes a procedure in C++?
+
+✔ A block of code that uses the void keyword to perform an action without returning a value.
+
+
+A block of code that requires a specific return type like int or string.
+
+
+A block of code that must always be stored in a variable when called.
+
+
+A block of code that calculates mathematical formulas.
