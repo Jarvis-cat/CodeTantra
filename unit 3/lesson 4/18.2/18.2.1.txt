@@ -1,0 +1,44 @@
+A default argument is a value provided in function declaration which is automatically assigned to the respective formal parameter by the compiler if the caller of the function doesn’t provide a value for the argument.
+
+The idea behind default argument is simple. If a function is called by passing arguments, those arguments are used by the function. But if the arguments are not passed while invoking a function then the default values are used. The default argument values are specified only in the function declaration.
+
+A default argument is checked for their type at the time of declaration and evaluated at the time of the function call.
+
+Once a default value is used for an argument then all subsequent arguments must have default values up to the end.
+
+Let us consider the below example:
+#include <iostream>
+using  namespace std;
+int sum(int x, int y, int z = 0, int w = 0) {
+	return x + y + z + w;
+}
+int main() {
+	cout << sum(10, 15) << endl;
+	cout << sum(10, 15, 25) << endl;
+	cout << sum(10, 15, 25, 30) << endl;
+}
+In the function call of sum(10, 15), the values 10, 15 are passed to the function sum() and the remaining two values are filled with default arguments declared in function declaration.
+
+In the function call of sum(10, 15, 25), the values 10, 15, 25 are passed to the function sum() and the only one value is filled with default argument.
+
+in the function call of sum(10, 15, 25, 30), the values 10, 15, 25, 30 are passed to the function sum() and the no defult argument is filled.
+
+Let us consider examples:
+int sum(int x, int y, int z = 0, int w); // It gives an error because the variable z has a default value but default value is not assigned for w
+int sum(int a, int b = 3, int c, int d = 4); // Can not miss a default argument in between two arguments
+int sum(int a, int b = 3, int c, int d); // User must provide default values for each argument after the variable b
+Click on the  button to know how to use default arguments in functions.
+---------------------------------------
+Which of the following is not the correct of declaring default arguments in the function. Select all correct options.
+
+
+✔int sum(int x, int y, int z = 0, int w); 
+
+
+✔int sum(int a, int b = 3, int c, int d = 4);
+
+
+✔int sum(int a, int b = 3, int c, int d);
+
+
+int sum(int a, int b = 3, int c = 4, int d = 5);

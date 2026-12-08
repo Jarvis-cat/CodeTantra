@@ -1,0 +1,23 @@
+Select the correct output for the below C++ code?
+#include <iostream>
+using  namespace std;
+void function1(int a, bool flag = true) {
+	if (flag == true ) {
+		cout << "Flag is true and a = " << a;
+	} else {
+		cout << "Flag is false and a = " << a;
+	}
+}
+int main() {
+	function1(99, false);
+	return 0;
+}
+
+
+Flag is true and a = 9
+
+✔Flag is false and a = 99
+
+Flag is true and a = 99
+
+Flag is false and a = 9
