@@ -1,0 +1,29 @@
+Remember that inline is only a request to the compiler and it is not a command. So, the compiler can ignore the request for inline in some situations.
+
+Compiler may not perform inlining in such circumstances like:
+If a function contains a loop
+If a function contains static variables
+If a function is recursive
+If a function return type is other than void, and the return statement does not exist in the function body
+If a function contains a switch or goto statement
+The advantages of Inline functions are:
+It speeds up your program by avoiding function calling overhead
+It saves the overhead of push or pop variables on the stack when the function is called
+It saves overhead of a return call from a function
+When we inline a function, we may enable the compiler to perform context-specific optimization on the body of the function and such optimizations are not possible for the normal function calls
+Inline function may be useful for embedded systems because inline can yield less code than the function call preamble and return
+The disadvantages of Inline functions are:
+If you use too many inline functions then the size of the binary executable file will be large, because of the duplication of same code
+Too much inlining can also reduce your instruction cache hit rate, thus reduces the speed of instruction fetch from that of cache memory to that of primary memory
+Inline function may increase compile time overhead. If someone changes the code inside the inline function then all the calling location has to be recompiled because the compiler would require replacing all the code once again to reflect the changes. Otherwise, it will continue with old functionality
+Inline functions may not be useful for many embedded systems because in embedded systems code size is more important than speed
+Inline functions might cause thrashing because inlining might increase the size of the binary executable file
+Select all the correct statements given below.
+
+✔Large inline functions cause cache misses and affect performance negatively.
+
+✔Inline functions do not get any storage.
+
+If a function is recursive then the compiler performs inlining.
+
+✔Inline functions reduce the function call overhead.
