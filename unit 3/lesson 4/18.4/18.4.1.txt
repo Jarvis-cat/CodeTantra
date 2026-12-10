@@ -1,0 +1,44 @@
+Recursion function calls can be classified into the below two types:
+When a function calls itself directly, it is called a direct recursion. In such cases only one function is involved, which calls itself until the given condition is met.
+In indirect recursion two or more functions can be involved, where the recursive call be initiated by one of the intermediary functions.
+// Direct recursion
+
+int sum(int n) {
+	.......	
+	if (condition) {
+		variable = sum(n-1);
+	}
+}
+// Indirect recursion
+
+int sum(int n) {
+	.......	
+	if (condition) {
+		variable = total(n-1);
+	}
+}
+int total(int n) {
+	.......	
+	if (condition) {
+		variable = sum(n-1);
+	}
+}
+While using recursion, programmers need to be careful to define an exit condition from the function, otherwise the calls might result into an infinite loop.
+
+Recursive functions are very useful to solve many mathematical problems like to calculating factorial, generating Fibonacci series, etc.
+
+Some of the important points to remember when writing a program involving recursion process.
+In recursion, it is essential for a function to call itself; otherwise recursion will not take place.
+Only user defined functions can be involved in the recursion. Library function cannot be involved in recursion because their source code cannot be viewed.
+To stop the recursive function it is necessary to base the recursion on test condition and proper terminating statement.
+During recursion, at each recursive call new memory is allocated to all the local variables of the recursive functions with the same name.
+When a recursive function is executed, all the recursive calls are pushed onto the stack until the terminating condition is not detected. When the terminating condition is detected, the recursive calls stored in the stack are popped and executed. The last call is executed first then second, then third and so on.
+----------------------------------------
+Q. Select all the correct statements given below.
+
+✔In indirect recursion process of two functions, first function is called the second function and the second function calls the first function recursively.
+
+✔In recursion process a data structure called stack is used for storage.
+
+During execution of a recursive function, variables used the same memory during function calls
+
