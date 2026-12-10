@@ -1,0 +1,26 @@
+In C++, an argument to a function can be declared as const as:
+return-type function-name(const data-type variable-name);
+The qualifier const tells the compiler that the function should not modify the argument. The compiler will generate an error when this condition is violated.
+
+The purpose of adding const to data type and variable inside argument is to catch errors if the user accidentally wants to change the original value of the variable.
+
+Let us consider the below example:
+#include <iostream>
+using  namespace std;
+void sample(const int v = 0) {
+	v = v * 2;	// Error, you cannot change the value of v
+	cout << v << endl;	
+}
+int main() {
+	int x = 10;
+	cout << x << endl;
+	sample(x);
+}
+In the above example, the argument v is a constant and it can not be changed. So, it gives an error message.
+
+
+✔const is a keyword used to refer a constant.
+
+A constant value can not be passed to a function.
+
+✔By a constant argument, it means that the function cannot modify the argument.

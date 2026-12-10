@@ -1,0 +1,26 @@
+Select the correct output for the below C++ code?
+#include <iostream>
+using  namespace std;
+void function(const int a = 999) { 
+	cout << a << endl;	
+}
+int main(){
+	int x = 10;
+	cout << x << endl;
+	function(555);
+	function();
+}
+
+10
+999
+999
+
+10
+555
+555
+
+Compilation error
+
+✔10
+ 555
+ 999
