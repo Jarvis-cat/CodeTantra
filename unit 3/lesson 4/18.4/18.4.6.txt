@@ -1,0 +1,23 @@
+In C++ it is possible for functions to call themselves.
+
+A function is called recursive if a statement within the body of the function calls the same function. This is also known as circular definition or self-reference.
+
+There is a distinct difference between the normal and recursive functions.
+A normal function will be invoked by another function.
+A recursive function is invoked by itself directly or indirectly as long as the given condition is satisfied.
+Recursive functions are useful while constructing the data structures like stacks, queues, linked lists and trees.
+
+Every recursive function must satisfy the following two criteria’s or properties.
+Base criteria: There must be at least one base criteria or condition in recursion process, such that, when this condition is met the function stops calling itself recursively.
+Recursive step: The recursive calls should progress in such a way that each time a recursive call is made it comes closer to the base criteria.
+A recursive function which satisfies the above two properties is said to be a well defined recursive function.
+---------------------------------------------------
+Q. Select all the correct statements given below.
+
+✔A function call when made within the definition of the same function is known as a recursion function.
+
+A successful recursive function can be written without a base criteria (i.e., a condition which stops calling the same function recursively).
+
+✔Every time a recursive call is made, the arguments passed to the function should be closer to the base criteria.
+
+There cannot be more than one recursive call inside the same function.
