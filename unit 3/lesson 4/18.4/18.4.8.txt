@@ -1,0 +1,21 @@
+Some of the advantages of using recursion are :
+
+Using recursion, code becomes more readable while implementing data structures like stacks, queues, linked lists and trees.
+
+Using recursion, a program can be written in a concise form (shorter way).
+
+Some of the disadvantages of using recursion are :
+
+It requires extra storage space. The recursive calls and automatic variables are stored on the function call stack. For every recursive call, separate memory is allocated to automatic variables on the function call stack.
+
+The recursive functions are not always efficient in execution speed as they have to push and pop the data on the function call stack.
+--------------------------------------------------------
+Q. Select all the correct statements given below.
+
+Number of lines of code written in recursion process are more than the number of lines of code written using loops.
+
+✔All recursive functions requires base criteria, not to get into an infinite loop.
+
+For the usage of recursion, use the keyword recursion before the function call.
+
+✔By using recursion the memory usage is increased compared to loops.
